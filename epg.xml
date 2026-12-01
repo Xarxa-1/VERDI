@@ -3,33 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261201060000 +0100" stop="20261201080227 +0100" channel="tem1">
-    <title lang="ca">Grans esperances</title>
-    <desc lang="ca">GRANS ESPERANCES (Great expectations)
-El fill d'un ferrer molt humil vol convertir-se en un cavaller. Gràcies als diners donats per un benefactor anònim, el jove pot anar a Londres a estudiar. D'aquesta manera, troba l'oportunitat d'apropar-se a la noia de qui està enamorat des que era un nen, neboda d'una aristòcrata. Nova adaptació de la novel·la homònima de Charles Dickens.
-Direcció: Mike Newell
-Intèrprets: Jeremy Irvine, Ralph Fiennes, Helena Bonham Carter, Holliday Grainger, Robbie Coltrane, Olly Alexander, Jason Flemyng, David Walliams, Sally Hawkins, Jessie Cave, Toby Irvine, Ewen Bremner, Ralph Ineson, Richard James
+  <programme start="20261202001356 +0100" stop="20261202014156 +0100" channel="tem1">
+    <title lang="ca">La mirada de l'amor</title>
+    <desc lang="ca">LA MIRADA DE L'AMOR (The face of love)
+Nikki és una dona que va perdre el seu marit, de qui estava profundament enamorada. Un dia troba un desconegut que s'assembla molt físicament al seu difunt marit. La semblança és tan extraordinària que Nikki se sentirà atreta per l'home d'una manera irresistible.
+Direcció: Arie Posin
+Intèrprets: Annette Bening, Ed Harris, Robin Williams, Amy Brenneman, Jess Weixler, Linda Park, Jeffrey Vincent Parise, Deana Molle', Kim Farris, Christian Mendez
+Guió: Arie Posin i Matthew McDuffie
+Música: Marcelo Zarvos
+Fotografia: Antonio Riestra
+Durada: 87 minuts
 Idioma versió original: anglès
-Producció: BBC Films, 2012 (Gran Bretanya)
-Durada: 123 minuts
-Guió: David Nicholls, basat en la novel·la homònima de Charles Dickens
-Fotografia: John Mathieson
-Música: Richard Hartley</desc>
+Producció: Mockingbird Pictures i Exclusive Films, 2013 (Estats Units)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261201080227 +0100" stop="20261201094019 +0100" channel="tem1">
-    <title lang="ca">Deixa't anar!</title>
-    <desc lang="ca">DEIXA'T ANAR! 'Lasciati andare'
-Direcció: Francesco Amato
-Guió: Francesco Amato, Francesco Bruni, Davide Lantieri
-Producció: Cattleya, Rai
-Any: 2017
-Durada: 97
-País: Itàlia
-Música: Andrea Farri
-Fotografia: Vladan Radovic
-Intèrprets: Toni Servillo, Verónica Echegui, Valentina Carnelutti, Luca Marinelli, Pietro Sermonti, Carla Signoris, Carlo De Ruggieri, Giulio Beranek, Vincenzo Nemolato, Antonio Petrocelli, Glen Blackhall, Paolo Graziosi, Odette Adado, Giacomo Poretti
-Un psicoanalista freudià que viu amb la seva exdona es veu obligat a practicar esport a causa del seu estat de salut. D'aquesta manera coneix la Claudia, una entrenadora personal que el farà veure la vida d'una forma diferent.</desc>
+  <programme start="20261202014156 +0100" stop="20261202032822 +0100" channel="tem1">
+    <title lang="ca">Ferida</title>
+    <desc lang="ca">FERIDA (Damage)
+Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
+ i European Co-Production Fund (França i Gran Bretanya), 1992
+Direcció: Louis Malle / Durada: 108 minuts
+Guió: David Hare, basat en la novel·la de Josephine Hart
+Fotografia: Peter Biziou (color)
+Música: Zbigniew Preisner
+Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
+A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
