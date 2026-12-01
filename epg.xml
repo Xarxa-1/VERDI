@@ -3,44 +3,33 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261130142748 +0100" stop="20261130164411 +0100" channel="tem1">
-    <title lang="ca">Retorn a Howards End</title>
-    <desc lang="ca">RETORN A HOWARDS END (Howards End)-dual-
-Producció: Warner i Merchant Ivory Productions (Gran Bretanya), 1991
-Direcció: James Ivory / Durada: 143 minuts
-Guió: Ruth Prawer Jhabvala, basat en la novel.la d'E.M. Forster
-Fotografia: Tony Pierce-Roberts (color)
-Música: Richard Robbins
-Intèrprets:Vanessa Redgrave (Ruth Wilcox)
-Helena Bonham-Carter (Helen Schlegel)
-Emma Thompson (Margaret Schlegel)
-Anthony Hopkins (Henry Wilcox)
-Joseph Bennett (Paul Wilcox)
-Prunella Scales (tieta Juley)
-
-Margaret i Helen Schegel són dues germanes cultes, intel.ligents i, tenint en compte l'ambient 
-del Londres de principis de segle, força emancipades. Fan amistat amb la família Wilcox, una 
-gent rica i convencional, i Helen s'enamora del jove Paul Wilcox. Però l'idil·li acaba malament i 
-les dues famílies deixen de relacionar-se. Es retroben casualment i Margaret es fa tan amiga de 
-la senyora Wilcox que, quan ella mor, li deixa en testament la mansió campestre de Howards 
-End. Helen hi és indiferent, dedicada completament a ajudar un pobre escrivent amb dificultats 
-econòmiques. La família Wilcox reacciona molt malament davant del testament, però el vidu 
-Wilcox reprèn el contacte amb Margaret i s'hi casa.</desc>
+  <programme start="20261201060000 +0100" stop="20261201080227 +0100" channel="tem1">
+    <title lang="ca">Grans esperances</title>
+    <desc lang="ca">GRANS ESPERANCES (Great expectations)
+El fill d'un ferrer molt humil vol convertir-se en un cavaller. Gràcies als diners donats per un benefactor anònim, el jove pot anar a Londres a estudiar. D'aquesta manera, troba l'oportunitat d'apropar-se a la noia de qui està enamorat des que era un nen, neboda d'una aristòcrata. Nova adaptació de la novel·la homònima de Charles Dickens.
+Direcció: Mike Newell
+Intèrprets: Jeremy Irvine, Ralph Fiennes, Helena Bonham Carter, Holliday Grainger, Robbie Coltrane, Olly Alexander, Jason Flemyng, David Walliams, Sally Hawkins, Jessie Cave, Toby Irvine, Ewen Bremner, Ralph Ineson, Richard James
+Idioma versió original: anglès
+Producció: BBC Films, 2012 (Gran Bretanya)
+Durada: 123 minuts
+Guió: David Nicholls, basat en la novel·la homònima de Charles Dickens
+Fotografia: John Mathieson
+Música: Richard Hartley</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261130164411 +0100" stop="20261130183003 +0100" channel="tem1">
-    <title lang="ca">Tren de nit a Lisboa</title>
-    <desc lang="ca">TREN DE NIT A LISBOA 'Night traint to Lisbon'
-Direcció: Bille August
-Guió: Ulrich Herrmann, Greg Latter.
-Producció: Studio Hamburg Produktion für Film &amp; Fernsehen
-Any: 2013
-Durada: 110
-País: Alemanya
-Música: Annette Focks
-Fotografia: Filip Zumbrunn
-Intèrprets: Jeremy Irons, Jack Huston, Christopher Lee, Mélanie Laurent, Charlotte Rampling, Lena Olin, Tom Courtenay, Bruno Ganz, August Diehl, Martina Gedeck, Beatriz Batarda, Burghart Klaußner, Nicolau Breyner, Filipe Vargas, Adriano Luz, Marco D'Almeida
-El professor Gregorius salva una noia a Berna. Poc després troba el llibre del poeta portuguès Amadeu do Prado. Aquest descobriment l'impulsa a agafar el primer tren nocturn a Lisboa.</desc>
+  <programme start="20261201080227 +0100" stop="20261201094019 +0100" channel="tem1">
+    <title lang="ca">Deixa't anar!</title>
+    <desc lang="ca">DEIXA'T ANAR! 'Lasciati andare'
+Direcció: Francesco Amato
+Guió: Francesco Amato, Francesco Bruni, Davide Lantieri
+Producció: Cattleya, Rai
+Any: 2017
+Durada: 97
+País: Itàlia
+Música: Andrea Farri
+Fotografia: Vladan Radovic
+Intèrprets: Toni Servillo, Verónica Echegui, Valentina Carnelutti, Luca Marinelli, Pietro Sermonti, Carla Signoris, Carlo De Ruggieri, Giulio Beranek, Vincenzo Nemolato, Antonio Petrocelli, Glen Blackhall, Paolo Graziosi, Odette Adado, Giacomo Poretti
+Un psicoanalista freudià que viu amb la seva exdona es veu obligat a practicar esport a causa del seu estat de salut. D'aquesta manera coneix la Claudia, una entrenadora personal que el farà veure la vida d'una forma diferent.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
