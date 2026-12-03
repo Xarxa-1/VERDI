@@ -3,7 +3,7 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261202182450 +0100" stop="20261202195301 +0100" channel="tem1">
+  <programme start="20261203201800 +0100" stop="20261203214611 +0100" channel="tem1">
     <title lang="ca">Àtic sense ascensor</title>
     <desc lang="ca">ÀTIC SENSE ASCENSOR (5 flights up)
 La Ruth i l'Alex, un matrimoni de Nova York, fa més de 40 anys que viuen al mateix bonic àtic a Brooklyn. Planegen traslladar-se a un altre lloc, doncs la falta d'ascensor de l'edifici comença a ser un problema per a ells, però mentrestant no marxen, recorden tots els moments que han viscut allà, tot esperant les ofertes de possibles compradors.
@@ -16,19 +16,17 @@ Fotografia: Jonathan Freeman
 Música: David Newman</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261202195301 +0100" stop="20261202212924 +0100" channel="tem1">
-    <title lang="ca">Wonder Wheel</title>
-    <desc lang="ca">WONDER WHEEL 'Wonder Wheel'
-Direcció: Woody Allen
-Guió: Woody Allen
-Producció: Gravier Productions, Prime Video, Amazon MGM Studios
-Any: 2017
-Durada: 101
-País: Estats Units
-Fotografia: Vittorio Storaro
-Intèrprets: Kate Winslet, Justin Timberlake, Juno Temple, James Belushi, Jack Gore, Max Casella, Michael Zegarski, Tony Sirico, Debi Mazar, Geneva Carr, Steve Schirripa, David Krumholtz, Robert C. Kirk, Tommy Nohilly, John Doumanian, Tom Guiry, Bobby Slayton
-'Wonder Wheel' ens situa a Coney Island a la dècada del 1950. La Ginny i el Humpty són un matrimoni en crisi. A més, tot s'agreuja quan apareix la filla d'ell, que fuig d'un grup de mafiosos que la volen assassinar.
-</desc>
+  <programme start="20261203214611 +0100" stop="20261203231925 +0100" channel="tem1">
+    <title lang="ca">L'amor és a l'aire</title>
+    <desc lang="ca">L'AMOR ÉS A L'AIRE (Amour &amp; turbulences)
+La Julie torna a París des de Nova York per casar-se. A l'avió li toca seure al costat de l'Antoine, el seu ex. Antoine és un home molt atractiu amb qui la Julie va sortir fa tres anys. Durant les set hores de vol, ell mirarà de reconquistar-la, mentre que ella farà tot el possible per no caure de nou a les seves xarxes.
+Direcció: Alexandre Castagnetti
+Intèrprets: Ludivine Sagnier, Nicolas Bedos, Jonathan Cohen, Arnaud Ducret, Brigitte Catillon
+Guió: Vincent Angell, Xavier Nemo, Nirina Ralanto, Julien Simonet, Nicolas Bedos i Brigitte Bémol
+Fotografia: Yannick Ressigeac
+Durada: 
+Idioma versió original: francès
+Producció: Révérence, Manchester Films i Thelma Films, 2013 (França)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
