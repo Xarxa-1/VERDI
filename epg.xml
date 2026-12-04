@@ -3,32 +3,33 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261204104038 +0100" stop="20261204120849 +0100" channel="tem1">
-    <title lang="ca">Àtic sense ascensor</title>
-    <desc lang="ca">ÀTIC SENSE ASCENSOR (5 flights up)
-La Ruth i l'Alex, un matrimoni de Nova York, fa més de 40 anys que viuen al mateix bonic àtic a Brooklyn. Planegen traslladar-se a un altre lloc, doncs la falta d'ascensor de l'edifici comença a ser un problema per a ells, però mentrestant no marxen, recorden tots els moments que han viscut allà, tot esperant les ofertes de possibles compradors.
-Direcció: Richard Loncraine
-Intèrprets: Morgan Freeman, Diane Keaton, Cynthia Nixon, Claire van der Boom, Korey Jackson, Carrie Preston, Sterling Jerins, Josh Pais, Miriam Shor
-Guió: Charlie Peters
-Producció: Focus World / Manu Propria Entertainment / Revelations Entertainment / Latitude Productions, 2014 (Estats Units)
-Durada: 88 minuts
-Fotografia: Jonathan Freeman
-Música: David Newman</desc>
+  <programme start="20261204184409 +0100" stop="20261204203159 +0100" channel="tem1">
+    <title lang="ca">Cartes a Roxane</title>
+    <desc lang="ca">CARTES A ROXANNE 'Edmond'
+Direcció: Alexis Michalik
+Guió: Alexis Michalik
+Producció: Légende Films, Rosemonde Films, Umedia 
+Any: 2018 
+Durada: 112 
+País: França 
+Música: Romain Trouillet 
+Fotografia: Giovanni Fiore Coltellacci 
+Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
+París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261204120849 +0100" stop="20261204134129 +0100" channel="tem1">
-    <title lang="ca">El dia del teu casament</title>
-    <desc lang="ca">EL DIA DEL TEU CASAMENT (The right kind of wrong)
-Direcció: Jeremiah Chechik
-Guió: Megan Martin (Novel·la: Tim Sandlin)
-Producció: Nomadic Pictures / Serendipity Point Films
-Durada: 92 minuts
-País de producció: Canadà
-Any de producció: 2013
-Fotografía: Luc Montpellier
-Música: Rachel Portman
-Intèrprets: Ryan Kwanten, Sara Canning, Catherine O'Hara, Will Sasso, Ryan McPartlin, Kristen Hager, Raoul Bhaneja
-En Leo, un escriptor fracassat que treballa de rentaplats, s'acaba separant de la seva dona, la Julie, que va recollint tots els greuges que té contra ell en un blog titulat 'Per què no t'aguanto'. El blog té tant d'èxit que tothom s'acaba assabentant dels defectes d'en Leo. Al mateix temps, ell s'enamora a primera vista d'una noia, la Colette, que va vestida de núvia i s'està a punt de casar. Es fa passar per un convidat, la segueix al ranxo on se celebra la cerimònia i quan en té l'ocasió intenta lligar-se-la, però no se'n surt. En Leo està convençut que la Colette s'ha equivocat casant-se amb un advocat 'pijo', perquè veu que ella és molt diferent. I inicia una campanya de conquista de la Colette.</desc>
+  <programme start="20261204203159 +0100" stop="20261204223426 +0100" channel="tem1">
+    <title lang="ca">Grans esperances</title>
+    <desc lang="ca">GRANS ESPERANCES (Great expectations)
+El fill d'un ferrer molt humil vol convertir-se en un cavaller. Gràcies als diners donats per un benefactor anònim, el jove pot anar a Londres a estudiar. D'aquesta manera, troba l'oportunitat d'apropar-se a la noia de qui està enamorat des que era un nen, neboda d'una aristòcrata. Nova adaptació de la novel·la homònima de Charles Dickens.
+Direcció: Mike Newell
+Intèrprets: Jeremy Irvine, Ralph Fiennes, Helena Bonham Carter, Holliday Grainger, Robbie Coltrane, Olly Alexander, Jason Flemyng, David Walliams, Sally Hawkins, Jessie Cave, Toby Irvine, Ewen Bremner, Ralph Ineson, Richard James
+Idioma versió original: anglès
+Producció: BBC Films, 2012 (Gran Bretanya)
+Durada: 123 minuts
+Guió: David Nicholls, basat en la novel·la homònima de Charles Dickens
+Fotografia: John Mathieson
+Música: Richard Hartley</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
