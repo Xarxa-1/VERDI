@@ -3,7 +3,7 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261203201800 +0100" stop="20261203214611 +0100" channel="tem1">
+  <programme start="20261204104038 +0100" stop="20261204120849 +0100" channel="tem1">
     <title lang="ca">Àtic sense ascensor</title>
     <desc lang="ca">ÀTIC SENSE ASCENSOR (5 flights up)
 La Ruth i l'Alex, un matrimoni de Nova York, fa més de 40 anys que viuen al mateix bonic àtic a Brooklyn. Planegen traslladar-se a un altre lloc, doncs la falta d'ascensor de l'edifici comença a ser un problema per a ells, però mentrestant no marxen, recorden tots els moments que han viscut allà, tot esperant les ofertes de possibles compradors.
@@ -16,17 +16,19 @@ Fotografia: Jonathan Freeman
 Música: David Newman</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261203214611 +0100" stop="20261203231925 +0100" channel="tem1">
-    <title lang="ca">L'amor és a l'aire</title>
-    <desc lang="ca">L'AMOR ÉS A L'AIRE (Amour &amp; turbulences)
-La Julie torna a París des de Nova York per casar-se. A l'avió li toca seure al costat de l'Antoine, el seu ex. Antoine és un home molt atractiu amb qui la Julie va sortir fa tres anys. Durant les set hores de vol, ell mirarà de reconquistar-la, mentre que ella farà tot el possible per no caure de nou a les seves xarxes.
-Direcció: Alexandre Castagnetti
-Intèrprets: Ludivine Sagnier, Nicolas Bedos, Jonathan Cohen, Arnaud Ducret, Brigitte Catillon
-Guió: Vincent Angell, Xavier Nemo, Nirina Ralanto, Julien Simonet, Nicolas Bedos i Brigitte Bémol
-Fotografia: Yannick Ressigeac
-Durada: 
-Idioma versió original: francès
-Producció: Révérence, Manchester Films i Thelma Films, 2013 (França)</desc>
+  <programme start="20261204120849 +0100" stop="20261204134129 +0100" channel="tem1">
+    <title lang="ca">El dia del teu casament</title>
+    <desc lang="ca">EL DIA DEL TEU CASAMENT (The right kind of wrong)
+Direcció: Jeremiah Chechik
+Guió: Megan Martin (Novel·la: Tim Sandlin)
+Producció: Nomadic Pictures / Serendipity Point Films
+Durada: 92 minuts
+País de producció: Canadà
+Any de producció: 2013
+Fotografía: Luc Montpellier
+Música: Rachel Portman
+Intèrprets: Ryan Kwanten, Sara Canning, Catherine O'Hara, Will Sasso, Ryan McPartlin, Kristen Hager, Raoul Bhaneja
+En Leo, un escriptor fracassat que treballa de rentaplats, s'acaba separant de la seva dona, la Julie, que va recollint tots els greuges que té contra ell en un blog titulat 'Per què no t'aguanto'. El blog té tant d'èxit que tothom s'acaba assabentant dels defectes d'en Leo. Al mateix temps, ell s'enamora a primera vista d'una noia, la Colette, que va vestida de núvia i s'està a punt de casar. Es fa passar per un convidat, la segueix al ranxo on se celebra la cerimònia i quan en té l'ocasió intenta lligar-se-la, però no se'n surt. En Leo està convençut que la Colette s'ha equivocat casant-se amb un advocat 'pijo', perquè veu que ella és molt diferent. I inicia una campanya de conquista de la Colette.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
