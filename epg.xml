@@ -3,33 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261204184409 +0100" stop="20261204203159 +0100" channel="tem1">
-    <title lang="ca">Cartes a Roxane</title>
-    <desc lang="ca">CARTES A ROXANNE 'Edmond'
-Direcció: Alexis Michalik
-Guió: Alexis Michalik
-Producció: Légende Films, Rosemonde Films, Umedia 
-Any: 2018 
-Durada: 112 
-País: França 
-Música: Romain Trouillet 
-Fotografia: Giovanni Fiore Coltellacci 
-Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
-París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
+  <programme start="20261205001218 +0100" stop="20261205023958 +0100" channel="tem1">
+    <title lang="ca">Petites mentides sense importància</title>
+    <desc lang="ca">PETITES MENTIDES SENSE IMPORTÀNCIA (Les petits mouchoirs)
+Direcció i guió: Guillaume Canet
+Intèrprets: François Cluzet, Marion Cotillard, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Pascale Arbillot, Edouard Montoute, Valérie Bonneton, Laurent Lafitte, Anne Marivin, Louise Monot, Joel Dupuch, Hocine Merabet, Maxim Nucci, Mathieu Chedid, Nikita Lespinasse, Jeanne Dupuch, Marc Maire, Neo Broca
+Idioma versió original: francès
+Producció: Les Productions du Trésor, Europa Corp., M6 Films, Caneo Films, Canal+, Cofinovag, La Compagine Cinematographique Europeenne i Panache Productions, 2010 (França)
+Fotografia: Christophe Offenstein
+Música: diversos autors
+Max, el propietari d'un restaurant d'èxit, i la seva dona Véro conviden un grup d'amics a la seva casa de la platja. És una celebració que fan any rere any al començament de les vacances d'estiu. Però aquest cop, tot just quan estan a punt de marxar de Paris, el seu amic Ludo pateix un accident molt greu i els plans es capgiren.
+</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261204203159 +0100" stop="20261204223426 +0100" channel="tem1">
-    <title lang="ca">Grans esperances</title>
-    <desc lang="ca">GRANS ESPERANCES (Great expectations)
-El fill d'un ferrer molt humil vol convertir-se en un cavaller. Gràcies als diners donats per un benefactor anònim, el jove pot anar a Londres a estudiar. D'aquesta manera, troba l'oportunitat d'apropar-se a la noia de qui està enamorat des que era un nen, neboda d'una aristòcrata. Nova adaptació de la novel·la homònima de Charles Dickens.
-Direcció: Mike Newell
-Intèrprets: Jeremy Irvine, Ralph Fiennes, Helena Bonham Carter, Holliday Grainger, Robbie Coltrane, Olly Alexander, Jason Flemyng, David Walliams, Sally Hawkins, Jessie Cave, Toby Irvine, Ewen Bremner, Ralph Ineson, Richard James
-Idioma versió original: anglès
-Producció: BBC Films, 2012 (Gran Bretanya)
-Durada: 123 minuts
-Guió: David Nicholls, basat en la novel·la homònima de Charles Dickens
-Fotografia: John Mathieson
-Música: Richard Hartley</desc>
+  <programme start="20261205023958 +0100" stop="20261205042409 +0100" channel="tem1">
+    <title lang="ca">La delicadesa</title>
+    <desc lang="ca">LA DELICADESA (La délicatesse)
+Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
+Direcció: David Foenkinos i Stéphane Foenkinos
+Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
+Idioma versió original: francès
+Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
+Durada: 105 minuts
+Guió: David Foenkinos, basat en la seva novel·la
+Fotografia: Rémy Chevrin</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
