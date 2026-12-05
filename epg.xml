@@ -3,30 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261205001218 +0100" stop="20261205023958 +0100" channel="tem1">
-    <title lang="ca">Petites mentides sense importància</title>
-    <desc lang="ca">PETITES MENTIDES SENSE IMPORTÀNCIA (Les petits mouchoirs)
-Direcció i guió: Guillaume Canet
-Intèrprets: François Cluzet, Marion Cotillard, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Pascale Arbillot, Edouard Montoute, Valérie Bonneton, Laurent Lafitte, Anne Marivin, Louise Monot, Joel Dupuch, Hocine Merabet, Maxim Nucci, Mathieu Chedid, Nikita Lespinasse, Jeanne Dupuch, Marc Maire, Neo Broca
+  <programme start="20261205090839 +0100" stop="20261205104836 +0100" channel="tem1">
+    <title lang="ca">Els seductors</title>
+    <desc lang="ca">ELS SEDUCTORS (L'arnacoeur)
+L'Àlex i la seva germana es dediquen a separar parelles. Des de Mònaco fins al Marroc, cap lloc és massa lluny i cap feina és massa difícil. Són els millors fent el que fan, amb una taxa d'èxits del cent per cent. Per més immoral que pugui semblar la seva professió, ells tenen el seu propi codi d'honor. Regla número 1: No separar mai una parella estable. Regla número 2: No enamorar-se mai. Però quan un home els contracta per tal que posin fi a la relació de la seva filla amb el seu nòvio, comencen a trencar les regles.
+Direcció: Pascal Chaumeil
+Guió: Laurent Zeitoun, Jeremy Doner, Yohan Gromb
+Intèrprets: Romain Duris, Vanessa Paradis, Julie Ferrier, François Damiens, Helena Noguerra, Andrew Lincoln, Jacques Frantz, Amandine Dewasmes, Jean-Yves Lafesse
 Idioma versió original: francès
-Producció: Les Productions du Trésor, Europa Corp., M6 Films, Caneo Films, Canal+, Cofinovag, La Compagine Cinematographique Europeenne i Panache Productions, 2010 (França)
-Fotografia: Christophe Offenstein
-Música: diversos autors
-Max, el propietari d'un restaurant d'èxit, i la seva dona Véro conviden un grup d'amics a la seva casa de la platja. És una celebració que fan any rere any al començament de les vacances d'estiu. Però aquest cop, tot just quan estan a punt de marxar de Paris, el seu amic Ludo pateix un accident molt greu i els plans es capgiren.
-</desc>
+Producció: Coproducció França-Mònaco; IFC Films / Quad Films / Script Associes / Universal Pictures International / Chaocorp Coproduction / Cinemage 4 / Orange Cinema, 2010
+Durada: 99 minuts
+Fotografia: Thierry Arbogast
+Música: Klaus Badelt</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261205023958 +0100" stop="20261205042409 +0100" channel="tem1">
-    <title lang="ca">La delicadesa</title>
-    <desc lang="ca">LA DELICADESA (La délicatesse)
-Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
-Direcció: David Foenkinos i Stéphane Foenkinos
-Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
+  <programme start="20261205104836 +0100" stop="20261205122150 +0100" channel="tem1">
+    <title lang="ca">L'amor és a l'aire</title>
+    <desc lang="ca">L'AMOR ÉS A L'AIRE (Amour &amp; turbulences)
+La Julie torna a París des de Nova York per casar-se. A l'avió li toca seure al costat de l'Antoine, el seu ex. Antoine és un home molt atractiu amb qui la Julie va sortir fa tres anys. Durant les set hores de vol, ell mirarà de reconquistar-la, mentre que ella farà tot el possible per no caure de nou a les seves xarxes.
+Direcció: Alexandre Castagnetti
+Intèrprets: Ludivine Sagnier, Nicolas Bedos, Jonathan Cohen, Arnaud Ducret, Brigitte Catillon
+Guió: Vincent Angell, Xavier Nemo, Nirina Ralanto, Julien Simonet, Nicolas Bedos i Brigitte Bémol
+Fotografia: Yannick Ressigeac
+Durada: 
 Idioma versió original: francès
-Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
-Durada: 105 minuts
-Guió: David Foenkinos, basat en la seva novel·la
-Fotografia: Rémy Chevrin</desc>
+Producció: Révérence, Manchester Films i Thelma Films, 2013 (França)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
