@@ -3,31 +3,35 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261205090839 +0100" stop="20261205104836 +0100" channel="tem1">
-    <title lang="ca">Els seductors</title>
-    <desc lang="ca">ELS SEDUCTORS (L'arnacoeur)
-L'Àlex i la seva germana es dediquen a separar parelles. Des de Mònaco fins al Marroc, cap lloc és massa lluny i cap feina és massa difícil. Són els millors fent el que fan, amb una taxa d'èxits del cent per cent. Per més immoral que pugui semblar la seva professió, ells tenen el seu propi codi d'honor. Regla número 1: No separar mai una parella estable. Regla número 2: No enamorar-se mai. Però quan un home els contracta per tal que posin fi a la relació de la seva filla amb el seu nòvio, comencen a trencar les regles.
-Direcció: Pascal Chaumeil
-Guió: Laurent Zeitoun, Jeremy Doner, Yohan Gromb
-Intèrprets: Romain Duris, Vanessa Paradis, Julie Ferrier, François Damiens, Helena Noguerra, Andrew Lincoln, Jacques Frantz, Amandine Dewasmes, Jean-Yves Lafesse
-Idioma versió original: francès
-Producció: Coproducció França-Mònaco; IFC Films / Quad Films / Script Associes / Universal Pictures International / Chaocorp Coproduction / Cinemage 4 / Orange Cinema, 2010
-Durada: 99 minuts
-Fotografia: Thierry Arbogast
-Música: Klaus Badelt</desc>
+  <programme start="20261205185234 +0100" stop="20261205204024 +0100" channel="tem1">
+    <title lang="ca">Cartes a Roxane</title>
+    <desc lang="ca">CARTES A ROXANNE 'Edmond'
+Direcció: Alexis Michalik
+Guió: Alexis Michalik
+Producció: Légende Films, Rosemonde Films, Umedia 
+Any: 2018 
+Durada: 112 
+País: França 
+Música: Romain Trouillet 
+Fotografia: Giovanni Fiore Coltellacci 
+Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
+París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261205104836 +0100" stop="20261205122150 +0100" channel="tem1">
-    <title lang="ca">L'amor és a l'aire</title>
-    <desc lang="ca">L'AMOR ÉS A L'AIRE (Amour &amp; turbulences)
-La Julie torna a París des de Nova York per casar-se. A l'avió li toca seure al costat de l'Antoine, el seu ex. Antoine és un home molt atractiu amb qui la Julie va sortir fa tres anys. Durant les set hores de vol, ell mirarà de reconquistar-la, mentre que ella farà tot el possible per no caure de nou a les seves xarxes.
-Direcció: Alexandre Castagnetti
-Intèrprets: Ludivine Sagnier, Nicolas Bedos, Jonathan Cohen, Arnaud Ducret, Brigitte Catillon
-Guió: Vincent Angell, Xavier Nemo, Nirina Ralanto, Julien Simonet, Nicolas Bedos i Brigitte Bémol
-Fotografia: Yannick Ressigeac
-Durada: 
-Idioma versió original: francès
-Producció: Révérence, Manchester Films i Thelma Films, 2013 (França)</desc>
+  <programme start="20261205204024 +0100" stop="20261205231552 +0100" channel="tem1">
+    <title lang="ca">El que el dia deu a la nit</title>
+    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
+Direcció: Alexandre Arcady
+Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
+Producció: Alexandre Films / BE-FILMS / uFilm
+País de producció: França
+Any de producció: 2012
+Idioma versió original: Francès
+Durada: 155 minuts
+Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
+Música: Armand Amar
+Fotografía: Gilles Henry
+Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
