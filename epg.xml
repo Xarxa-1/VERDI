@@ -3,20 +3,20 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261206005810 +0100" stop="20261206022651 +0100" channel="tem1">
-    <title lang="ca">Le week-end</title>
-    <desc lang="ca">LE WEEK-END (Le week-end)
-En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
-Direcció: Roger Michell
-Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
-Guió: Hanif Kureishi
-Música: Jeremy Sams
-Fotografia: Nathalie Durand
-Idioma versió original: anglès
-Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
+  <programme start="20261206073047 +0100" stop="20261206085133 +0100" channel="tem1">
+    <title lang="ca">Tresor</title>
+    <desc lang="ca">TRESOR (Trésor)
+Fa cinc anys que Jean-Pierre i Nathalie són parella. Per celebrar l'aniversari, Jean-Pierre li regala a la seva xicota un cadell de buldog anglès. Nathalie rep el gosset boja d'alegria i entre l'animal i ella s'estableix un relació tan estreta que Jean-Pierre se sent desplaçat.
+Idioma versió original: francès
+Producció: TF1 Films, 2009 (França)
+Durada: 84 minuts
+Direció i guió: Claude Berri
+Fotografia: Agnès Godard
+Música: diversos autors
+Intèrprets: Alain Chabat, Mathilde Seigner, Hélène Vincent, Isabelle Nanty, Fanny Ardant, Stéphane Freiss</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261206022651 +0100" stop="20261206035502 +0100" channel="tem1">
+  <programme start="20261206085133 +0100" stop="20261206101944 +0100" channel="tem1">
     <title lang="ca">Àtic sense ascensor</title>
     <desc lang="ca">ÀTIC SENSE ASCENSOR (5 flights up)
 La Ruth i l'Alex, un matrimoni de Nova York, fa més de 40 anys que viuen al mateix bonic àtic a Brooklyn. Planegen traslladar-se a un altre lloc, doncs la falta d'ascensor de l'edifici comença a ser un problema per a ells, però mentrestant no marxen, recorden tots els moments que han viscut allà, tot esperant les ofertes de possibles compradors.
