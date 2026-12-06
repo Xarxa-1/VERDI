@@ -3,35 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261205185234 +0100" stop="20261205204024 +0100" channel="tem1">
-    <title lang="ca">Cartes a Roxane</title>
-    <desc lang="ca">CARTES A ROXANNE 'Edmond'
-Direcció: Alexis Michalik
-Guió: Alexis Michalik
-Producció: Légende Films, Rosemonde Films, Umedia 
-Any: 2018 
-Durada: 112 
-País: França 
-Música: Romain Trouillet 
-Fotografia: Giovanni Fiore Coltellacci 
-Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
-París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
+  <programme start="20261206005810 +0100" stop="20261206022651 +0100" channel="tem1">
+    <title lang="ca">Le week-end</title>
+    <desc lang="ca">LE WEEK-END (Le week-end)
+En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
+Direcció: Roger Michell
+Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
+Guió: Hanif Kureishi
+Música: Jeremy Sams
+Fotografia: Nathalie Durand
+Idioma versió original: anglès
+Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261205204024 +0100" stop="20261205231552 +0100" channel="tem1">
-    <title lang="ca">El que el dia deu a la nit</title>
-    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
-Direcció: Alexandre Arcady
-Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
-Producció: Alexandre Films / BE-FILMS / uFilm
-País de producció: França
-Any de producció: 2012
-Idioma versió original: Francès
-Durada: 155 minuts
-Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
-Música: Armand Amar
-Fotografía: Gilles Henry
-Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
+  <programme start="20261206022651 +0100" stop="20261206035502 +0100" channel="tem1">
+    <title lang="ca">Àtic sense ascensor</title>
+    <desc lang="ca">ÀTIC SENSE ASCENSOR (5 flights up)
+La Ruth i l'Alex, un matrimoni de Nova York, fa més de 40 anys que viuen al mateix bonic àtic a Brooklyn. Planegen traslladar-se a un altre lloc, doncs la falta d'ascensor de l'edifici comença a ser un problema per a ells, però mentrestant no marxen, recorden tots els moments que han viscut allà, tot esperant les ofertes de possibles compradors.
+Direcció: Richard Loncraine
+Intèrprets: Morgan Freeman, Diane Keaton, Cynthia Nixon, Claire van der Boom, Korey Jackson, Carrie Preston, Sterling Jerins, Josh Pais, Miriam Shor
+Guió: Charlie Peters
+Producció: Focus World / Manu Propria Entertainment / Revelations Entertainment / Latitude Productions, 2014 (Estats Units)
+Durada: 88 minuts
+Fotografia: Jonathan Freeman
+Música: David Newman</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
