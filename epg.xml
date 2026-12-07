@@ -3,32 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261207032319 +0100" stop="20261207060000 +0100" channel="tem1">
-    <title lang="ca">Petites mentides sense importància</title>
-    <desc lang="ca">PETITES MENTIDES SENSE IMPORTÀNCIA (Les petits mouchoirs)
-Direcció i guió: Guillaume Canet
-Intèrprets: François Cluzet, Marion Cotillard, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Pascale Arbillot, Edouard Montoute, Valérie Bonneton, Laurent Lafitte, Anne Marivin, Louise Monot, Joel Dupuch, Hocine Merabet, Maxim Nucci, Mathieu Chedid, Nikita Lespinasse, Jeanne Dupuch, Marc Maire, Neo Broca
+  <programme start="20261207151613 +0100" stop="20261207170823 +0100" channel="tem1">
+    <title lang="ca">Nova vida a Nova York</title>
+    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
+Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
+Direcció i guió: Cédric Klapisch
+Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
+Música: Christophe Minck
+Fotografia: Natasha Braier
+Durada: 112 minuts
 Idioma versió original: francès
-Producció: Les Productions du Trésor, Europa Corp., M6 Films, Caneo Films, Canal+, Cofinovag, La Compagine Cinematographique Europeenne i Panache Productions, 2010 (França)
-Fotografia: Christophe Offenstein
-Música: diversos autors
-Max, el propietari d'un restaurant d'èxit, i la seva dona Véro conviden un grup d'amics a la seva casa de la platja. És una celebració que fan any rere any al començament de les vacances d'estiu. Però aquest cop, tot just quan estan a punt de marxar de Paris, el seu amic Ludo pateix un accident molt greu i els plans es capgiren.
-</desc>
+Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261207060000 +0100" stop="20261207073752 +0100" channel="tem1">
-    <title lang="ca">Deixa't anar!</title>
-    <desc lang="ca">DEIXA'T ANAR! 'Lasciati andare'
-Direcció: Francesco Amato
-Guió: Francesco Amato, Francesco Bruni, Davide Lantieri
-Producció: Cattleya, Rai
-Any: 2017
-Durada: 97
-País: Itàlia
-Música: Andrea Farri
-Fotografia: Vladan Radovic
-Intèrprets: Toni Servillo, Verónica Echegui, Valentina Carnelutti, Luca Marinelli, Pietro Sermonti, Carla Signoris, Carlo De Ruggieri, Giulio Beranek, Vincenzo Nemolato, Antonio Petrocelli, Glen Blackhall, Paolo Graziosi, Odette Adado, Giacomo Poretti
-Un psicoanalista freudià que viu amb la seva exdona es veu obligat a practicar esport a causa del seu estat de salut. D'aquesta manera coneix la Claudia, una entrenadora personal que el farà veure la vida d'una forma diferent.</desc>
+  <programme start="20261207170823 +0100" stop="20261207185234 +0100" channel="tem1">
+    <title lang="ca">La delicadesa</title>
+    <desc lang="ca">LA DELICADESA (La délicatesse)
+Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
+Direcció: David Foenkinos i Stéphane Foenkinos
+Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
+Idioma versió original: francès
+Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
+Durada: 105 minuts
+Guió: David Foenkinos, basat en la seva novel·la
+Fotografia: Rémy Chevrin</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
