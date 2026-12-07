@@ -3,32 +3,32 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261206223036 +0100" stop="20261207000316 +0100" channel="tem1">
-    <title lang="ca">El dia del teu casament</title>
-    <desc lang="ca">EL DIA DEL TEU CASAMENT (The right kind of wrong)
-Direcció: Jeremiah Chechik
-Guió: Megan Martin (Novel·la: Tim Sandlin)
-Producció: Nomadic Pictures / Serendipity Point Films
-Durada: 92 minuts
-País de producció: Canadà
-Any de producció: 2013
-Fotografía: Luc Montpellier
-Música: Rachel Portman
-Intèrprets: Ryan Kwanten, Sara Canning, Catherine O'Hara, Will Sasso, Ryan McPartlin, Kristen Hager, Raoul Bhaneja
-En Leo, un escriptor fracassat que treballa de rentaplats, s'acaba separant de la seva dona, la Julie, que va recollint tots els greuges que té contra ell en un blog titulat 'Per què no t'aguanto'. El blog té tant d'èxit que tothom s'acaba assabentant dels defectes d'en Leo. Al mateix temps, ell s'enamora a primera vista d'una noia, la Colette, que va vestida de núvia i s'està a punt de casar. Es fa passar per un convidat, la segueix al ranxo on se celebra la cerimònia i quan en té l'ocasió intenta lligar-se-la, però no se'n surt. En Leo està convençut que la Colette s'ha equivocat casant-se amb un advocat 'pijo', perquè veu que ella és molt diferent. I inicia una campanya de conquista de la Colette.</desc>
+  <programme start="20261207032319 +0100" stop="20261207060000 +0100" channel="tem1">
+    <title lang="ca">Petites mentides sense importància</title>
+    <desc lang="ca">PETITES MENTIDES SENSE IMPORTÀNCIA (Les petits mouchoirs)
+Direcció i guió: Guillaume Canet
+Intèrprets: François Cluzet, Marion Cotillard, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Pascale Arbillot, Edouard Montoute, Valérie Bonneton, Laurent Lafitte, Anne Marivin, Louise Monot, Joel Dupuch, Hocine Merabet, Maxim Nucci, Mathieu Chedid, Nikita Lespinasse, Jeanne Dupuch, Marc Maire, Neo Broca
+Idioma versió original: francès
+Producció: Les Productions du Trésor, Europa Corp., M6 Films, Caneo Films, Canal+, Cofinovag, La Compagine Cinematographique Europeenne i Panache Productions, 2010 (França)
+Fotografia: Christophe Offenstein
+Música: diversos autors
+Max, el propietari d'un restaurant d'èxit, i la seva dona Véro conviden un grup d'amics a la seva casa de la platja. És una celebració que fan any rere any al començament de les vacances d'estiu. Però aquest cop, tot just quan estan a punt de marxar de Paris, el seu amic Ludo pateix un accident molt greu i els plans es capgiren.
+</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261207000316 +0100" stop="20261207013653 +0100" channel="tem1">
-    <title lang="ca">Els amics del nuvi</title>
-    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
-Idoima versió original: anglès
-Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
-Direcció i guió: Edward Burns
-Durada: 93 minuts
-Fotografia: William Rexer (Technicolor)
-Música: Robert Gary i P.T. Walkley
-Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
-Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
+  <programme start="20261207060000 +0100" stop="20261207073752 +0100" channel="tem1">
+    <title lang="ca">Deixa't anar!</title>
+    <desc lang="ca">DEIXA'T ANAR! 'Lasciati andare'
+Direcció: Francesco Amato
+Guió: Francesco Amato, Francesco Bruni, Davide Lantieri
+Producció: Cattleya, Rai
+Any: 2017
+Durada: 97
+País: Itàlia
+Música: Andrea Farri
+Fotografia: Vladan Radovic
+Intèrprets: Toni Servillo, Verónica Echegui, Valentina Carnelutti, Luca Marinelli, Pietro Sermonti, Carla Signoris, Carlo De Ruggieri, Giulio Beranek, Vincenzo Nemolato, Antonio Petrocelli, Glen Blackhall, Paolo Graziosi, Odette Adado, Giacomo Poretti
+Un psicoanalista freudià que viu amb la seva exdona es veu obligat a practicar esport a causa del seu estat de salut. D'aquesta manera coneix la Claudia, una entrenadora personal que el farà veure la vida d'una forma diferent.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
