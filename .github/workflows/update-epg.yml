@@ -2,8 +2,8 @@ name: Actualitza EPG 3Cat
 
 on:
   schedule:
-    - cron: '*/1 * * * *' # Cada 5 minuts (mínim de GitHub)
-  workflow_dispatch:      # Permet executar-ho manualment
+    - cron: '*/5 * * * *' # Cada 5 minuts (mínim de GitHub)
+    workflow_dispatch:      # Permet executar-ho manualment
 
 permissions:
   contents: write
