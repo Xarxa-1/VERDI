@@ -3,30 +3,32 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261207151613 +0100" stop="20261207170823 +0100" channel="tem1">
-    <title lang="ca">Nova vida a Nova York</title>
-    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
-Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
-Direcció i guió: Cédric Klapisch
-Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
-Música: Christophe Minck
-Fotografia: Natasha Braier
-Durada: 112 minuts
-Idioma versió original: francès
-Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
+  <programme start="20261208035502 +0100" stop="20261208060000 +0100" channel="tem1">
+    <title lang="ca">Ferida</title>
+    <desc lang="ca">FERIDA (Damage)
+Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
+ i European Co-Production Fund (França i Gran Bretanya), 1992
+Direcció: Louis Malle / Durada: 108 minuts
+Guió: David Hare, basat en la novel·la de Josephine Hart
+Fotografia: Peter Biziou (color)
+Música: Zbigniew Preisner
+Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
+A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261207170823 +0100" stop="20261207185234 +0100" channel="tem1">
-    <title lang="ca">La delicadesa</title>
-    <desc lang="ca">LA DELICADESA (La délicatesse)
-Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
-Direcció: David Foenkinos i Stéphane Foenkinos
-Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
-Idioma versió original: francès
-Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
-Durada: 105 minuts
-Guió: David Foenkinos, basat en la seva novel·la
-Fotografia: Rémy Chevrin</desc>
+  <programme start="20261208060000 +0100" stop="20261208073047 +0100" channel="tem1">
+    <title lang="ca">El nostre últim estiu a Escòcia</title>
+    <desc lang="ca">EL NOSTRE ÚLTIM ESTIU A ESCÒCIA (What we did on our holiday)
+Direcció i guió: Andy Hamilton, Guy Jenkin
+Producció: BBC Films / Lipsync Productions / Origin Pictures
+Any de producció: 2014
+País de producció: Itàlia
+Idioma versió original: Italià
+Durada: 90 minuts
+Fotografía: Martin Hawkins
+Música: Alex Heffes
+Intèrprets: Rosamund Pike, David Tennant, Billy Connolly, Celia Imrie, Emilia Jones, Ben Miller, Amelia Bullmore, Bobby Smalldridge, Alexia Barlier, Imogen Toner, Kirstin Murray
+En Doug i l'Abi són dos pares normals amb tres excèntrics fills que miren de fugir de l'estrés fent un viatge familiar a Escòcia. Allà viuran una gran trobada familiar on retrobaran el Gordie, el peculiar pare d'en Doug. No obstant, el que havia de ser un temps per la reconciliació, aviat esdevé un camp de mines de malentesos, retrets familiars i susceptibilitats ferides.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
