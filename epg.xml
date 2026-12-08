@@ -3,32 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261208035502 +0100" stop="20261208060000 +0100" channel="tem1">
-    <title lang="ca">Ferida</title>
-    <desc lang="ca">FERIDA (Damage)
-Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
- i European Co-Production Fund (França i Gran Bretanya), 1992
-Direcció: Louis Malle / Durada: 108 minuts
-Guió: David Hare, basat en la novel·la de Josephine Hart
-Fotografia: Peter Biziou (color)
-Música: Zbigniew Preisner
-Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
-A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
+  <programme start="20261208150637 +0100" stop="20261208163918 +0100" channel="tem1">
+    <title lang="ca">El nòvio de la meva mare</title>
+    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
+Idioma versió original: anglès
+Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
+Direcció i guió: Amy Heckerling 
+Durada: 96 minuts
+Fotografia: Brian Tufano (color)
+Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
+Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261208060000 +0100" stop="20261208073047 +0100" channel="tem1">
-    <title lang="ca">El nostre últim estiu a Escòcia</title>
-    <desc lang="ca">EL NOSTRE ÚLTIM ESTIU A ESCÒCIA (What we did on our holiday)
-Direcció i guió: Andy Hamilton, Guy Jenkin
-Producció: BBC Films / Lipsync Productions / Origin Pictures
-Any de producció: 2014
-País de producció: Itàlia
-Idioma versió original: Italià
-Durada: 90 minuts
-Fotografía: Martin Hawkins
-Música: Alex Heffes
-Intèrprets: Rosamund Pike, David Tennant, Billy Connolly, Celia Imrie, Emilia Jones, Ben Miller, Amelia Bullmore, Bobby Smalldridge, Alexia Barlier, Imogen Toner, Kirstin Murray
-En Doug i l'Abi són dos pares normals amb tres excèntrics fills que miren de fugir de l'estrés fent un viatge familiar a Escòcia. Allà viuran una gran trobada familiar on retrobaran el Gordie, el peculiar pare d'en Doug. No obstant, el que havia de ser un temps per la reconciliació, aviat esdevé un camp de mines de malentesos, retrets familiars i susceptibilitats ferides.</desc>
+  <programme start="20261208163918 +0100" stop="20261208182708 +0100" channel="tem1">
+    <title lang="ca">Cartes a Roxane</title>
+    <desc lang="ca">CARTES A ROXANNE 'Edmond'
+Direcció: Alexis Michalik
+Guió: Alexis Michalik
+Producció: Légende Films, Rosemonde Films, Umedia 
+Any: 2018 
+Durada: 112 
+País: França 
+Música: Romain Trouillet 
+Fotografia: Giovanni Fiore Coltellacci 
+Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
+París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
