@@ -3,31 +3,35 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261208150637 +0100" stop="20261208163918 +0100" channel="tem1">
-    <title lang="ca">El nòvio de la meva mare</title>
-    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
-Idioma versió original: anglès
-Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
-Direcció i guió: Amy Heckerling 
-Durada: 96 minuts
-Fotografia: Brian Tufano (color)
-Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
-Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
+  <programme start="20261208195508 +0100" stop="20261208223036 +0100" channel="tem1">
+    <title lang="ca">El que el dia deu a la nit</title>
+    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
+Direcció: Alexandre Arcady
+Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
+Producció: Alexandre Films / BE-FILMS / uFilm
+País de producció: França
+Any de producció: 2012
+Idioma versió original: Francès
+Durada: 155 minuts
+Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
+Música: Armand Amar
+Fotografía: Gilles Henry
+Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261208163918 +0100" stop="20261208182708 +0100" channel="tem1">
-    <title lang="ca">Cartes a Roxane</title>
-    <desc lang="ca">CARTES A ROXANNE 'Edmond'
-Direcció: Alexis Michalik
-Guió: Alexis Michalik
-Producció: Légende Films, Rosemonde Films, Umedia 
-Any: 2018 
-Durada: 112 
-País: França 
-Música: Romain Trouillet 
-Fotografia: Giovanni Fiore Coltellacci 
-Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
-París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
+  <programme start="20261208223036 +0100" stop="20261209000316 +0100" channel="tem1">
+    <title lang="ca">El dia del teu casament</title>
+    <desc lang="ca">EL DIA DEL TEU CASAMENT (The right kind of wrong)
+Direcció: Jeremiah Chechik
+Guió: Megan Martin (Novel·la: Tim Sandlin)
+Producció: Nomadic Pictures / Serendipity Point Films
+Durada: 92 minuts
+País de producció: Canadà
+Any de producció: 2013
+Fotografía: Luc Montpellier
+Música: Rachel Portman
+Intèrprets: Ryan Kwanten, Sara Canning, Catherine O'Hara, Will Sasso, Ryan McPartlin, Kristen Hager, Raoul Bhaneja
+En Leo, un escriptor fracassat que treballa de rentaplats, s'acaba separant de la seva dona, la Julie, que va recollint tots els greuges que té contra ell en un blog titulat 'Per què no t'aguanto'. El blog té tant d'èxit que tothom s'acaba assabentant dels defectes d'en Leo. Al mateix temps, ell s'enamora a primera vista d'una noia, la Colette, que va vestida de núvia i s'està a punt de casar. Es fa passar per un convidat, la segueix al ranxo on se celebra la cerimònia i quan en té l'ocasió intenta lligar-se-la, però no se'n surt. En Leo està convençut que la Colette s'ha equivocat casant-se amb un advocat 'pijo', perquè veu que ella és molt diferent. I inicia una campanya de conquista de la Colette.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
