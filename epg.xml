@@ -3,30 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261209032319 +0100" stop="20261209060000 +0100" channel="tem1">
-    <title lang="ca">Petites mentides sense importància</title>
-    <desc lang="ca">PETITES MENTIDES SENSE IMPORTÀNCIA (Les petits mouchoirs)
-Direcció i guió: Guillaume Canet
-Intèrprets: François Cluzet, Marion Cotillard, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Pascale Arbillot, Edouard Montoute, Valérie Bonneton, Laurent Lafitte, Anne Marivin, Louise Monot, Joel Dupuch, Hocine Merabet, Maxim Nucci, Mathieu Chedid, Nikita Lespinasse, Jeanne Dupuch, Marc Maire, Neo Broca
-Idioma versió original: francès
-Producció: Les Productions du Trésor, Europa Corp., M6 Films, Caneo Films, Canal+, Cofinovag, La Compagine Cinematographique Europeenne i Panache Productions, 2010 (França)
-Fotografia: Christophe Offenstein
-Música: diversos autors
-Max, el propietari d'un restaurant d'èxit, i la seva dona Véro conviden un grup d'amics a la seva casa de la platja. És una celebració que fan any rere any al començament de les vacances d'estiu. Però aquest cop, tot just quan estan a punt de marxar de Paris, el seu amic Ludo pateix un accident molt greu i els plans es capgiren.
-</desc>
+  <programme start="20261209182057 +0100" stop="20261209194908 +0100" channel="tem1">
+    <title lang="ca">Àtic sense ascensor</title>
+    <desc lang="ca">ÀTIC SENSE ASCENSOR (5 flights up)
+La Ruth i l'Alex, un matrimoni de Nova York, fa més de 40 anys que viuen al mateix bonic àtic a Brooklyn. Planegen traslladar-se a un altre lloc, doncs la falta d'ascensor de l'edifici comença a ser un problema per a ells, però mentrestant no marxen, recorden tots els moments que han viscut allà, tot esperant les ofertes de possibles compradors.
+Direcció: Richard Loncraine
+Intèrprets: Morgan Freeman, Diane Keaton, Cynthia Nixon, Claire van der Boom, Korey Jackson, Carrie Preston, Sterling Jerins, Josh Pais, Miriam Shor
+Guió: Charlie Peters
+Producció: Focus World / Manu Propria Entertainment / Revelations Entertainment / Latitude Productions, 2014 (Estats Units)
+Durada: 88 minuts
+Fotografia: Jonathan Freeman
+Música: David Newman</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261209060000 +0100" stop="20261209072841 +0100" channel="tem1">
-    <title lang="ca">Le week-end</title>
-    <desc lang="ca">LE WEEK-END (Le week-end)
-En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
-Direcció: Roger Michell
-Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
-Guió: Hanif Kureishi
-Música: Jeremy Sams
-Fotografia: Nathalie Durand
+  <programme start="20261209194908 +0100" stop="20261209211708 +0100" channel="tem1">
+    <title lang="ca">La mirada de l'amor</title>
+    <desc lang="ca">LA MIRADA DE L'AMOR (The face of love)
+Nikki és una dona que va perdre el seu marit, de qui estava profundament enamorada. Un dia troba un desconegut que s'assembla molt físicament al seu difunt marit. La semblança és tan extraordinària que Nikki se sentirà atreta per l'home d'una manera irresistible.
+Direcció: Arie Posin
+Intèrprets: Annette Bening, Ed Harris, Robin Williams, Amy Brenneman, Jess Weixler, Linda Park, Jeffrey Vincent Parise, Deana Molle', Kim Farris, Christian Mendez
+Guió: Arie Posin i Matthew McDuffie
+Música: Marcelo Zarvos
+Fotografia: Antonio Riestra
+Durada: 87 minuts
 Idioma versió original: anglès
-Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
+Producció: Mockingbird Pictures i Exclusive Films, 2013 (Estats Units)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
