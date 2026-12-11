@@ -3,7 +3,7 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261211003337 +0100" stop="20261211022547 +0100" channel="tem1">
+  <programme start="20261211164314 +0100" stop="20261211183524 +0100" channel="tem1">
     <title lang="ca">Nova vida a Nova York</title>
     <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
 Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
@@ -16,17 +16,17 @@ Idioma versió original: francès
 Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261211022547 +0100" stop="20261211041213 +0100" channel="tem1">
-    <title lang="ca">Ferida</title>
-    <desc lang="ca">FERIDA (Damage)
-Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
- i European Co-Production Fund (França i Gran Bretanya), 1992
-Direcció: Louis Malle / Durada: 108 minuts
-Guió: David Hare, basat en la novel·la de Josephine Hart
-Fotografia: Peter Biziou (color)
-Música: Zbigniew Preisner
-Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
-A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
+  <programme start="20261211183524 +0100" stop="20261211200405 +0100" channel="tem1">
+    <title lang="ca">Le week-end</title>
+    <desc lang="ca">LE WEEK-END (Le week-end)
+En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
+Direcció: Roger Michell
+Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
+Guió: Hanif Kureishi
+Música: Jeremy Sams
+Fotografia: Nathalie Durand
+Idioma versió original: anglès
+Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
