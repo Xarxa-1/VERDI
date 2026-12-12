@@ -3,32 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261212074750 +0100" stop="20261212095017 +0100" channel="tem1">
-    <title lang="ca">Grans esperances</title>
-    <desc lang="ca">GRANS ESPERANCES (Great expectations)
-El fill d'un ferrer molt humil vol convertir-se en un cavaller. Gràcies als diners donats per un benefactor anònim, el jove pot anar a Londres a estudiar. D'aquesta manera, troba l'oportunitat d'apropar-se a la noia de qui està enamorat des que era un nen, neboda d'una aristòcrata. Nova adaptació de la novel·la homònima de Charles Dickens.
-Direcció: Mike Newell
-Intèrprets: Jeremy Irvine, Ralph Fiennes, Helena Bonham Carter, Holliday Grainger, Robbie Coltrane, Olly Alexander, Jason Flemyng, David Walliams, Sally Hawkins, Jessie Cave, Toby Irvine, Ewen Bremner, Ralph Ineson, Richard James
-Idioma versió original: anglès
-Producció: BBC Films, 2012 (Gran Bretanya)
-Durada: 123 minuts
-Guió: David Nicholls, basat en la novel·la homònima de Charles Dickens
-Fotografia: John Mathieson
-Música: Richard Hartley</desc>
+  <programme start="20261212231925 +0100" stop="20261213005302 +0100" channel="tem1">
+    <title lang="ca">Els amics del nuvi</title>
+    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
+Idoima versió original: anglès
+Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
+Direcció i guió: Edward Burns
+Durada: 93 minuts
+Fotografia: William Rexer (Technicolor)
+Música: Robert Gary i P.T. Walkley
+Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
+Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261212095017 +0100" stop="20261212113014 +0100" channel="tem1">
-    <title lang="ca">Els seductors</title>
-    <desc lang="ca">ELS SEDUCTORS (L'arnacoeur)
-L'Àlex i la seva germana es dediquen a separar parelles. Des de Mònaco fins al Marroc, cap lloc és massa lluny i cap feina és massa difícil. Són els millors fent el que fan, amb una taxa d'èxits del cent per cent. Per més immoral que pugui semblar la seva professió, ells tenen el seu propi codi d'honor. Regla número 1: No separar mai una parella estable. Regla número 2: No enamorar-se mai. Però quan un home els contracta per tal que posin fi a la relació de la seva filla amb el seu nòvio, comencen a trencar les regles.
-Direcció: Pascal Chaumeil
-Guió: Laurent Zeitoun, Jeremy Doner, Yohan Gromb
-Intèrprets: Romain Duris, Vanessa Paradis, Julie Ferrier, François Damiens, Helena Noguerra, Andrew Lincoln, Jacques Frantz, Amandine Dewasmes, Jean-Yves Lafesse
-Idioma versió original: francès
-Producció: Coproducció França-Mònaco; IFC Films / Quad Films / Script Associes / Universal Pictures International / Chaocorp Coproduction / Cinemage 4 / Orange Cinema, 2010
-Durada: 99 minuts
-Fotografia: Thierry Arbogast
-Música: Klaus Badelt</desc>
+  <programme start="20261213005302 +0100" stop="20261213023520 +0100" channel="tem1">
+    <title lang="ca">Una mica gelosa</title>
+    <desc lang="ca">UNA MICA GELOSA (Jalouse)
+Direcció i guió: David Foenkinos, Stéphane Foenkinos
+Producció: Mandarin Production
+País: França
+Durada: 102 minuts
+Any: 2017
+Fotografia: Guillaume Deffontaines
+Intèrprets: Karin Viard, Marie-Julie Baup, Thibault de Montalembert, Anaïs Demoustier, Anne Dorval, Corentin Fila, Stéphane Foenkinos, Éric Frey, Bruno Todeschini, Dara Tombroff
+
+Sobtadament la Nathalie, una dona divorciada professora de francès i mare adorable, esdevé una persona gelosa. El procés de gelosia comença amb la seva pròpia filla, una guapa ballarina de 18 anys. El problema va en augment al començar a ser gelosa amb els seus amic, companys de feina i veïns.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
