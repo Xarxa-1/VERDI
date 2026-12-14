@@ -3,30 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261214023958 +0100" stop="20261214042409 +0100" channel="tem1">
-    <title lang="ca">La delicadesa</title>
-    <desc lang="ca">LA DELICADESA (La délicatesse)
-Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
-Direcció: David Foenkinos i Stéphane Foenkinos
-Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
+  <programme start="20261214170504 +0100" stop="20261214182550 +0100" channel="tem1">
+    <title lang="ca">Tresor</title>
+    <desc lang="ca">TRESOR (Trésor)
+Fa cinc anys que Jean-Pierre i Nathalie són parella. Per celebrar l'aniversari, Jean-Pierre li regala a la seva xicota un cadell de buldog anglès. Nathalie rep el gosset boja d'alegria i entre l'animal i ella s'estableix un relació tan estreta que Jean-Pierre se sent desplaçat.
 Idioma versió original: francès
-Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
-Durada: 105 minuts
-Guió: David Foenkinos, basat en la seva novel·la
-Fotografia: Rémy Chevrin</desc>
+Producció: TF1 Films, 2009 (França)
+Durada: 84 minuts
+Direció i guió: Claude Berri
+Fotografia: Agnès Godard
+Música: diversos autors
+Intèrprets: Alain Chabat, Mathilde Seigner, Hélène Vincent, Isabelle Nanty, Fanny Ardant, Stéphane Freiss</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261214042409 +0100" stop="20261214060000 +0100" channel="tem1">
-    <title lang="ca">Le week-end</title>
-    <desc lang="ca">LE WEEK-END (Le week-end)
-En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
-Direcció: Roger Michell
-Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
-Guió: Hanif Kureishi
-Música: Jeremy Sams
-Fotografia: Nathalie Durand
-Idioma versió original: anglès
-Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
+  <programme start="20261214182550 +0100" stop="20261214201800 +0100" channel="tem1">
+    <title lang="ca">Nova vida a Nova York</title>
+    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
+Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
+Direcció i guió: Cédric Klapisch
+Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
+Música: Christophe Minck
+Fotografia: Natasha Braier
+Durada: 112 minuts
+Idioma versió original: francès
+Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
