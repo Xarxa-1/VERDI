@@ -3,20 +3,7 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261214170504 +0100" stop="20261214182550 +0100" channel="tem1">
-    <title lang="ca">Tresor</title>
-    <desc lang="ca">TRESOR (Trésor)
-Fa cinc anys que Jean-Pierre i Nathalie són parella. Per celebrar l'aniversari, Jean-Pierre li regala a la seva xicota un cadell de buldog anglès. Nathalie rep el gosset boja d'alegria i entre l'animal i ella s'estableix un relació tan estreta que Jean-Pierre se sent desplaçat.
-Idioma versió original: francès
-Producció: TF1 Films, 2009 (França)
-Durada: 84 minuts
-Direció i guió: Claude Berri
-Fotografia: Agnès Godard
-Música: diversos autors
-Intèrprets: Alain Chabat, Mathilde Seigner, Hélène Vincent, Isabelle Nanty, Fanny Ardant, Stéphane Freiss</desc>
-    <category lang="ca">Pel·lícula</category>
-  </programme>
-  <programme start="20261214182550 +0100" stop="20261214201800 +0100" channel="tem1">
+  <programme start="20261215134129 +0100" stop="20261215153339 +0100" channel="tem1">
     <title lang="ca">Nova vida a Nova York</title>
     <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
 Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
@@ -27,6 +14,23 @@ Fotografia: Natasha Braier
 Durada: 112 minuts
 Idioma versió original: francès
 Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
+    <category lang="ca">Pel·lícula</category>
+  </programme>
+  <programme start="20261215153339 +0100" stop="20261215171741 +0100" channel="tem1">
+    <title lang="ca">Abans del capvespre</title>
+    <desc lang="ca">ABANS DEL CAPVESPRE (Before Midnight)
+Direcció: Richard Linklater
+Guió: Richard Linklater, Julie Delpy, Ethan Hawke
+Durada: 104 minuts
+Producció: Sony Pictures Classic / Castle Rock Entertainment
+País de producció: Estats Units
+Any de producció: 2013
+Idioma versió original: Anglès
+Gènere: Romanç. Drama romàntic.
+Música: Graham Reynolds
+Fotografia: Christos Voudouris
+Repartiment: Julie Delpy, Ethan Hawke, Seamus Davey-Fitzpatrick, Jennifer Prior, Charlotte Prior, Xenia Kalogeropoulou, Walter Lassally, Ariane Labed, Yannis Papadopoulos, Athina Rachel Tsangari, Panos Koronis
+La tercera part de la trilogia passa aGrècia. Nou anys després de la seva segona trobada romàntica, el destí torna a fer que es trobin les vides de la Celine (Julie Delpy) i del Jesse (Ethan Hawke).</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
