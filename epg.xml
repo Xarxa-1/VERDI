@@ -3,34 +3,33 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261215134129 +0100" stop="20261215153339 +0100" channel="tem1">
-    <title lang="ca">Nova vida a Nova York</title>
-    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
-Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
-Direcció i guió: Cédric Klapisch
-Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
-Música: Christophe Minck
-Fotografia: Natasha Braier
-Durada: 112 minuts
-Idioma versió original: francès
-Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
+  <programme start="20261216073752 +0100" stop="20261216090839 +0100" channel="tem1">
+    <title lang="ca">El nostre últim estiu a Escòcia</title>
+    <desc lang="ca">EL NOSTRE ÚLTIM ESTIU A ESCÒCIA (What we did on our holiday)
+Direcció i guió: Andy Hamilton, Guy Jenkin
+Producció: BBC Films / Lipsync Productions / Origin Pictures
+Any de producció: 2014
+País de producció: Itàlia
+Idioma versió original: Italià
+Durada: 90 minuts
+Fotografía: Martin Hawkins
+Música: Alex Heffes
+Intèrprets: Rosamund Pike, David Tennant, Billy Connolly, Celia Imrie, Emilia Jones, Ben Miller, Amelia Bullmore, Bobby Smalldridge, Alexia Barlier, Imogen Toner, Kirstin Murray
+En Doug i l'Abi són dos pares normals amb tres excèntrics fills que miren de fugir de l'estrés fent un viatge familiar a Escòcia. Allà viuran una gran trobada familiar on retrobaran el Gordie, el peculiar pare d'en Doug. No obstant, el que havia de ser un temps per la reconciliació, aviat esdevé un camp de mines de malentesos, retrets familiars i susceptibilitats ferides.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261215153339 +0100" stop="20261215171741 +0100" channel="tem1">
-    <title lang="ca">Abans del capvespre</title>
-    <desc lang="ca">ABANS DEL CAPVESPRE (Before Midnight)
-Direcció: Richard Linklater
-Guió: Richard Linklater, Julie Delpy, Ethan Hawke
-Durada: 104 minuts
-Producció: Sony Pictures Classic / Castle Rock Entertainment
-País de producció: Estats Units
-Any de producció: 2013
-Idioma versió original: Anglès
-Gènere: Romanç. Drama romàntic.
-Música: Graham Reynolds
-Fotografia: Christos Voudouris
-Repartiment: Julie Delpy, Ethan Hawke, Seamus Davey-Fitzpatrick, Jennifer Prior, Charlotte Prior, Xenia Kalogeropoulou, Walter Lassally, Ariane Labed, Yannis Papadopoulos, Athina Rachel Tsangari, Panos Koronis
-La tercera part de la trilogia passa aGrècia. Nou anys després de la seva segona trobada romàntica, el destí torna a fer que es trobin les vides de la Celine (Julie Delpy) i del Jesse (Ethan Hawke).</desc>
+  <programme start="20261216090839 +0100" stop="20261216104836 +0100" channel="tem1">
+    <title lang="ca">Els seductors</title>
+    <desc lang="ca">ELS SEDUCTORS (L'arnacoeur)
+L'Àlex i la seva germana es dediquen a separar parelles. Des de Mònaco fins al Marroc, cap lloc és massa lluny i cap feina és massa difícil. Són els millors fent el que fan, amb una taxa d'èxits del cent per cent. Per més immoral que pugui semblar la seva professió, ells tenen el seu propi codi d'honor. Regla número 1: No separar mai una parella estable. Regla número 2: No enamorar-se mai. Però quan un home els contracta per tal que posin fi a la relació de la seva filla amb el seu nòvio, comencen a trencar les regles.
+Direcció: Pascal Chaumeil
+Guió: Laurent Zeitoun, Jeremy Doner, Yohan Gromb
+Intèrprets: Romain Duris, Vanessa Paradis, Julie Ferrier, François Damiens, Helena Noguerra, Andrew Lincoln, Jacques Frantz, Amandine Dewasmes, Jean-Yves Lafesse
+Idioma versió original: francès
+Producció: Coproducció França-Mònaco; IFC Films / Quad Films / Script Associes / Universal Pictures International / Chaocorp Coproduction / Cinemage 4 / Orange Cinema, 2010
+Durada: 99 minuts
+Fotografia: Thierry Arbogast
+Música: Klaus Badelt</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
