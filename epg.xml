@@ -3,32 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261216170823 +0100" stop="20261216185234 +0100" channel="tem1">
-    <title lang="ca">La delicadesa</title>
-    <desc lang="ca">LA DELICADESA (La délicatesse)
-Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
-Direcció: David Foenkinos i Stéphane Foenkinos
-Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
-Idioma versió original: francès
-Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
-Durada: 105 minuts
-Guió: David Foenkinos, basat en la seva novel·la
-Fotografia: Rémy Chevrin</desc>
+  <programme start="20261216231552 +0100" stop="20261217005810 +0100" channel="tem1">
+    <title lang="ca">Una mica gelosa</title>
+    <desc lang="ca">UNA MICA GELOSA (Jalouse)
+Direcció i guió: David Foenkinos, Stéphane Foenkinos
+Producció: Mandarin Production
+País: França
+Durada: 102 minuts
+Any: 2017
+Fotografia: Guillaume Deffontaines
+Intèrprets: Karin Viard, Marie-Julie Baup, Thibault de Montalembert, Anaïs Demoustier, Anne Dorval, Corentin Fila, Stéphane Foenkinos, Éric Frey, Bruno Todeschini, Dara Tombroff
+
+Sobtadament la Nathalie, una dona divorciada professora de francès i mare adorable, esdevé una persona gelosa. El procés de gelosia comença amb la seva pròpia filla, una guapa ballarina de 18 anys. El problema va en augment al començar a ser gelosa amb els seus amic, companys de feina i veïns.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261216185234 +0100" stop="20261216204024 +0100" channel="tem1">
-    <title lang="ca">Cartes a Roxane</title>
-    <desc lang="ca">CARTES A ROXANNE 'Edmond'
-Direcció: Alexis Michalik
-Guió: Alexis Michalik
-Producció: Légende Films, Rosemonde Films, Umedia 
-Any: 2018 
-Durada: 112 
-País: França 
-Música: Romain Trouillet 
-Fotografia: Giovanni Fiore Coltellacci 
-Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
-París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
+  <programme start="20261217005810 +0100" stop="20261217022651 +0100" channel="tem1">
+    <title lang="ca">Le week-end</title>
+    <desc lang="ca">LE WEEK-END (Le week-end)
+En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
+Direcció: Roger Michell
+Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
+Guió: Hanif Kureishi
+Música: Jeremy Sams
+Fotografia: Nathalie Durand
+Idioma versió original: anglès
+Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
