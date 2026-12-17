@@ -3,36 +3,33 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261217101944 +0100" stop="20261217115607 +0100" channel="tem1">
-    <title lang="ca">Wonder Wheel</title>
-    <desc lang="ca">WONDER WHEEL 'Wonder Wheel'
-Direcció: Woody Allen
-Guió: Woody Allen
-Producció: Gravier Productions, Prime Video, Amazon MGM Studios
-Any: 2017
-Durada: 101
-País: Estats Units
-Fotografia: Vittorio Storaro
-Intèrprets: Kate Winslet, Justin Timberlake, Juno Temple, James Belushi, Jack Gore, Max Casella, Michael Zegarski, Tony Sirico, Debi Mazar, Geneva Carr, Steve Schirripa, David Krumholtz, Robert C. Kirk, Tommy Nohilly, John Doumanian, Tom Guiry, Bobby Slayton
-'Wonder Wheel' ens situa a Coney Island a la dècada del 1950. La Ginny i el Humpty són un matrimoni en crisi. A més, tot s'agreuja quan apareix la filla d'ell, que fuig d'un grup de mafiosos que la volen assassinar.
-</desc>
+  <programme start="20261217163918 +0100" stop="20261217182708 +0100" channel="tem1">
+    <title lang="ca">Cartes a Roxane</title>
+    <desc lang="ca">CARTES A ROXANNE 'Edmond'
+Direcció: Alexis Michalik
+Guió: Alexis Michalik
+Producció: Légende Films, Rosemonde Films, Umedia 
+Any: 2018 
+Durada: 112 
+País: França 
+Música: Romain Trouillet 
+Fotografia: Giovanni Fiore Coltellacci 
+Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
+París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261217115607 +0100" stop="20261217134009 +0100" channel="tem1">
-    <title lang="ca">Abans del capvespre</title>
-    <desc lang="ca">ABANS DEL CAPVESPRE (Before Midnight)
-Direcció: Richard Linklater
-Guió: Richard Linklater, Julie Delpy, Ethan Hawke
-Durada: 104 minuts
-Producció: Sony Pictures Classic / Castle Rock Entertainment
-País de producció: Estats Units
-Any de producció: 2013
-Idioma versió original: Anglès
-Gènere: Romanç. Drama romàntic.
-Música: Graham Reynolds
-Fotografia: Christos Voudouris
-Repartiment: Julie Delpy, Ethan Hawke, Seamus Davey-Fitzpatrick, Jennifer Prior, Charlotte Prior, Xenia Kalogeropoulou, Walter Lassally, Ariane Labed, Yannis Papadopoulos, Athina Rachel Tsangari, Panos Koronis
-La tercera part de la trilogia passa aGrècia. Nou anys després de la seva segona trobada romàntica, el destí torna a fer que es trobin les vides de la Celine (Julie Delpy) i del Jesse (Ethan Hawke).</desc>
+  <programme start="20261217182708 +0100" stop="20261217195508 +0100" channel="tem1">
+    <title lang="ca">La mirada de l'amor</title>
+    <desc lang="ca">LA MIRADA DE L'AMOR (The face of love)
+Nikki és una dona que va perdre el seu marit, de qui estava profundament enamorada. Un dia troba un desconegut que s'assembla molt físicament al seu difunt marit. La semblança és tan extraordinària que Nikki se sentirà atreta per l'home d'una manera irresistible.
+Direcció: Arie Posin
+Intèrprets: Annette Bening, Ed Harris, Robin Williams, Amy Brenneman, Jess Weixler, Linda Park, Jeffrey Vincent Parise, Deana Molle', Kim Farris, Christian Mendez
+Guió: Arie Posin i Matthew McDuffie
+Música: Marcelo Zarvos
+Fotografia: Antonio Riestra
+Durada: 87 minuts
+Idioma versió original: anglès
+Producció: Mockingbird Pictures i Exclusive Films, 2013 (Estats Units)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
