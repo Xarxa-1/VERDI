@@ -3,32 +3,36 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261217035502 +0100" stop="20261217060000 +0100" channel="tem1">
-    <title lang="ca">Ferida</title>
-    <desc lang="ca">FERIDA (Damage)
-Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
- i European Co-Production Fund (França i Gran Bretanya), 1992
-Direcció: Louis Malle / Durada: 108 minuts
-Guió: David Hare, basat en la novel·la de Josephine Hart
-Fotografia: Peter Biziou (color)
-Música: Zbigniew Preisner
-Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
-A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
+  <programme start="20261217101944 +0100" stop="20261217115607 +0100" channel="tem1">
+    <title lang="ca">Wonder Wheel</title>
+    <desc lang="ca">WONDER WHEEL 'Wonder Wheel'
+Direcció: Woody Allen
+Guió: Woody Allen
+Producció: Gravier Productions, Prime Video, Amazon MGM Studios
+Any: 2017
+Durada: 101
+País: Estats Units
+Fotografia: Vittorio Storaro
+Intèrprets: Kate Winslet, Justin Timberlake, Juno Temple, James Belushi, Jack Gore, Max Casella, Michael Zegarski, Tony Sirico, Debi Mazar, Geneva Carr, Steve Schirripa, David Krumholtz, Robert C. Kirk, Tommy Nohilly, John Doumanian, Tom Guiry, Bobby Slayton
+'Wonder Wheel' ens situa a Coney Island a la dècada del 1950. La Ginny i el Humpty són un matrimoni en crisi. A més, tot s'agreuja quan apareix la filla d'ell, que fuig d'un grup de mafiosos que la volen assassinar.
+</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261217060000 +0100" stop="20261217073047 +0100" channel="tem1">
-    <title lang="ca">El nostre últim estiu a Escòcia</title>
-    <desc lang="ca">EL NOSTRE ÚLTIM ESTIU A ESCÒCIA (What we did on our holiday)
-Direcció i guió: Andy Hamilton, Guy Jenkin
-Producció: BBC Films / Lipsync Productions / Origin Pictures
-Any de producció: 2014
-País de producció: Itàlia
-Idioma versió original: Italià
-Durada: 90 minuts
-Fotografía: Martin Hawkins
-Música: Alex Heffes
-Intèrprets: Rosamund Pike, David Tennant, Billy Connolly, Celia Imrie, Emilia Jones, Ben Miller, Amelia Bullmore, Bobby Smalldridge, Alexia Barlier, Imogen Toner, Kirstin Murray
-En Doug i l'Abi són dos pares normals amb tres excèntrics fills que miren de fugir de l'estrés fent un viatge familiar a Escòcia. Allà viuran una gran trobada familiar on retrobaran el Gordie, el peculiar pare d'en Doug. No obstant, el que havia de ser un temps per la reconciliació, aviat esdevé un camp de mines de malentesos, retrets familiars i susceptibilitats ferides.</desc>
+  <programme start="20261217115607 +0100" stop="20261217134009 +0100" channel="tem1">
+    <title lang="ca">Abans del capvespre</title>
+    <desc lang="ca">ABANS DEL CAPVESPRE (Before Midnight)
+Direcció: Richard Linklater
+Guió: Richard Linklater, Julie Delpy, Ethan Hawke
+Durada: 104 minuts
+Producció: Sony Pictures Classic / Castle Rock Entertainment
+País de producció: Estats Units
+Any de producció: 2013
+Idioma versió original: Anglès
+Gènere: Romanç. Drama romàntic.
+Música: Graham Reynolds
+Fotografia: Christos Voudouris
+Repartiment: Julie Delpy, Ethan Hawke, Seamus Davey-Fitzpatrick, Jennifer Prior, Charlotte Prior, Xenia Kalogeropoulou, Walter Lassally, Ariane Labed, Yannis Papadopoulos, Athina Rachel Tsangari, Panos Koronis
+La tercera part de la trilogia passa aGrècia. Nou anys després de la seva segona trobada romàntica, el destí torna a fer que es trobin les vides de la Celine (Julie Delpy) i del Jesse (Ethan Hawke).</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
