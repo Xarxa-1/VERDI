@@ -3,35 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261217195508 +0100" stop="20261217223036 +0100" channel="tem1">
-    <title lang="ca">El que el dia deu a la nit</title>
-    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
-Direcció: Alexandre Arcady
-Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
-Producció: Alexandre Films / BE-FILMS / uFilm
-País de producció: França
-Any de producció: 2012
-Idioma versió original: Francès
-Durada: 155 minuts
-Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
-Música: Armand Amar
-Fotografía: Gilles Henry
-Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
+  <programme start="20261218000316 +0100" stop="20261218013653 +0100" channel="tem1">
+    <title lang="ca">Els amics del nuvi</title>
+    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
+Idoima versió original: anglès
+Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
+Direcció i guió: Edward Burns
+Durada: 93 minuts
+Fotografia: William Rexer (Technicolor)
+Música: Robert Gary i P.T. Walkley
+Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
+Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261217223036 +0100" stop="20261218000316 +0100" channel="tem1">
-    <title lang="ca">El dia del teu casament</title>
-    <desc lang="ca">EL DIA DEL TEU CASAMENT (The right kind of wrong)
-Direcció: Jeremiah Chechik
-Guió: Megan Martin (Novel·la: Tim Sandlin)
-Producció: Nomadic Pictures / Serendipity Point Films
-Durada: 92 minuts
-País de producció: Canadà
-Any de producció: 2013
-Fotografía: Luc Montpellier
-Música: Rachel Portman
-Intèrprets: Ryan Kwanten, Sara Canning, Catherine O'Hara, Will Sasso, Ryan McPartlin, Kristen Hager, Raoul Bhaneja
-En Leo, un escriptor fracassat que treballa de rentaplats, s'acaba separant de la seva dona, la Julie, que va recollint tots els greuges que té contra ell en un blog titulat 'Per què no t'aguanto'. El blog té tant d'èxit que tothom s'acaba assabentant dels defectes d'en Leo. Al mateix temps, ell s'enamora a primera vista d'una noia, la Colette, que va vestida de núvia i s'està a punt de casar. Es fa passar per un convidat, la segueix al ranxo on se celebra la cerimònia i quan en té l'ocasió intenta lligar-se-la, però no se'n surt. En Leo està convençut que la Colette s'ha equivocat casant-se amb un advocat 'pijo', perquè veu que ella és molt diferent. I inicia una campanya de conquista de la Colette.</desc>
+  <programme start="20261218013653 +0100" stop="20261218032319 +0100" channel="tem1">
+    <title lang="ca">Ferida</title>
+    <desc lang="ca">FERIDA (Damage)
+Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
+ i European Co-Production Fund (França i Gran Bretanya), 1992
+Direcció: Louis Malle / Durada: 108 minuts
+Guió: David Hare, basat en la novel·la de Josephine Hart
+Fotografia: Peter Biziou (color)
+Música: Zbigniew Preisner
+Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
+A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
