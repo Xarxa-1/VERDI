@@ -3,31 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261218060000 +0100" stop="20261218072841 +0100" channel="tem1">
-    <title lang="ca">Le week-end</title>
-    <desc lang="ca">LE WEEK-END (Le week-end)
-En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
-Direcció: Roger Michell
-Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
-Guió: Hanif Kureishi
-Música: Jeremy Sams
-Fotografia: Nathalie Durand
-Idioma versió original: anglès
-Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
+  <programme start="20261218110731 +0100" stop="20261218124949 +0100" channel="tem1">
+    <title lang="ca">Una mica gelosa</title>
+    <desc lang="ca">UNA MICA GELOSA (Jalouse)
+Direcció i guió: David Foenkinos, Stéphane Foenkinos
+Producció: Mandarin Production
+País: França
+Durada: 102 minuts
+Any: 2017
+Fotografia: Guillaume Deffontaines
+Intèrprets: Karin Viard, Marie-Julie Baup, Thibault de Montalembert, Anaïs Demoustier, Anne Dorval, Corentin Fila, Stéphane Foenkinos, Éric Frey, Bruno Todeschini, Dara Tombroff
+
+Sobtadament la Nathalie, una dona divorciada professora de francès i mare adorable, esdevé una persona gelosa. El procés de gelosia comença amb la seva pròpia filla, una guapa ballarina de 18 anys. El problema va en augment al començar a ser gelosa amb els seus amic, companys de feina i veïns.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261218072841 +0100" stop="20261218090504 +0100" channel="tem1">
-    <title lang="ca">Wonder Wheel</title>
-    <desc lang="ca">WONDER WHEEL 'Wonder Wheel'
-Direcció: Woody Allen
-Guió: Woody Allen
-Producció: Gravier Productions, Prime Video, Amazon MGM Studios
-Any: 2017
-Durada: 101
-País: Estats Units
-Fotografia: Vittorio Storaro
-Intèrprets: Kate Winslet, Justin Timberlake, Juno Temple, James Belushi, Jack Gore, Max Casella, Michael Zegarski, Tony Sirico, Debi Mazar, Geneva Carr, Steve Schirripa, David Krumholtz, Robert C. Kirk, Tommy Nohilly, John Doumanian, Tom Guiry, Bobby Slayton
-'Wonder Wheel' ens situa a Coney Island a la dècada del 1950. La Ginny i el Humpty són un matrimoni en crisi. A més, tot s'agreuja quan apareix la filla d'ell, que fuig d'un grup de mafiosos que la volen assassinar.
+  <programme start="20261218124949 +0100" stop="20261218151729 +0100" channel="tem1">
+    <title lang="ca">Petites mentides sense importància</title>
+    <desc lang="ca">PETITES MENTIDES SENSE IMPORTÀNCIA (Les petits mouchoirs)
+Direcció i guió: Guillaume Canet
+Intèrprets: François Cluzet, Marion Cotillard, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Pascale Arbillot, Edouard Montoute, Valérie Bonneton, Laurent Lafitte, Anne Marivin, Louise Monot, Joel Dupuch, Hocine Merabet, Maxim Nucci, Mathieu Chedid, Nikita Lespinasse, Jeanne Dupuch, Marc Maire, Neo Broca
+Idioma versió original: francès
+Producció: Les Productions du Trésor, Europa Corp., M6 Films, Caneo Films, Canal+, Cofinovag, La Compagine Cinematographique Europeenne i Panache Productions, 2010 (França)
+Fotografia: Christophe Offenstein
+Música: diversos autors
+Max, el propietari d'un restaurant d'èxit, i la seva dona Véro conviden un grup d'amics a la seva casa de la platja. És una celebració que fan any rere any al començament de les vacances d'estiu. Però aquest cop, tot just quan estan a punt de marxar de Paris, el seu amic Ludo pateix un accident molt greu i els plans es capgiren.
 </desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
