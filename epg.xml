@@ -3,30 +3,32 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261218000316 +0100" stop="20261218013653 +0100" channel="tem1">
-    <title lang="ca">Els amics del nuvi</title>
-    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
-Idoima versió original: anglès
-Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
-Direcció i guió: Edward Burns
-Durada: 93 minuts
-Fotografia: William Rexer (Technicolor)
-Música: Robert Gary i P.T. Walkley
-Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
-Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
+  <programme start="20261218060000 +0100" stop="20261218072841 +0100" channel="tem1">
+    <title lang="ca">Le week-end</title>
+    <desc lang="ca">LE WEEK-END (Le week-end)
+En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
+Direcció: Roger Michell
+Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
+Guió: Hanif Kureishi
+Música: Jeremy Sams
+Fotografia: Nathalie Durand
+Idioma versió original: anglès
+Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261218013653 +0100" stop="20261218032319 +0100" channel="tem1">
-    <title lang="ca">Ferida</title>
-    <desc lang="ca">FERIDA (Damage)
-Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
- i European Co-Production Fund (França i Gran Bretanya), 1992
-Direcció: Louis Malle / Durada: 108 minuts
-Guió: David Hare, basat en la novel·la de Josephine Hart
-Fotografia: Peter Biziou (color)
-Música: Zbigniew Preisner
-Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
-A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
+  <programme start="20261218072841 +0100" stop="20261218090504 +0100" channel="tem1">
+    <title lang="ca">Wonder Wheel</title>
+    <desc lang="ca">WONDER WHEEL 'Wonder Wheel'
+Direcció: Woody Allen
+Guió: Woody Allen
+Producció: Gravier Productions, Prime Video, Amazon MGM Studios
+Any: 2017
+Durada: 101
+País: Estats Units
+Fotografia: Vittorio Storaro
+Intèrprets: Kate Winslet, Justin Timberlake, Juno Temple, James Belushi, Jack Gore, Max Casella, Michael Zegarski, Tony Sirico, Debi Mazar, Geneva Carr, Steve Schirripa, David Krumholtz, Robert C. Kirk, Tommy Nohilly, John Doumanian, Tom Guiry, Bobby Slayton
+'Wonder Wheel' ens situa a Coney Island a la dècada del 1950. La Ginny i el Humpty són un matrimoni en crisi. A més, tot s'agreuja quan apareix la filla d'ell, que fuig d'un grup de mafiosos que la volen assassinar.
+</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
