@@ -3,32 +3,33 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261219152515 +0100" stop="20261219170512 +0100" channel="tem1">
-    <title lang="ca">Els seductors</title>
-    <desc lang="ca">ELS SEDUCTORS (L'arnacoeur)
-L'Àlex i la seva germana es dediquen a separar parelles. Des de Mònaco fins al Marroc, cap lloc és massa lluny i cap feina és massa difícil. Són els millors fent el que fan, amb una taxa d'èxits del cent per cent. Per més immoral que pugui semblar la seva professió, ells tenen el seu propi codi d'honor. Regla número 1: No separar mai una parella estable. Regla número 2: No enamorar-se mai. Però quan un home els contracta per tal que posin fi a la relació de la seva filla amb el seu nòvio, comencen a trencar les regles.
-Direcció: Pascal Chaumeil
-Guió: Laurent Zeitoun, Jeremy Doner, Yohan Gromb
-Intèrprets: Romain Duris, Vanessa Paradis, Julie Ferrier, François Damiens, Helena Noguerra, Andrew Lincoln, Jacques Frantz, Amandine Dewasmes, Jean-Yves Lafesse
+  <programme start="20261219184730 +0100" stop="20261219203141 +0100" channel="tem1">
+    <title lang="ca">La delicadesa</title>
+    <desc lang="ca">LA DELICADESA (La délicatesse)
+Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
+Direcció: David Foenkinos i Stéphane Foenkinos
+Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
 Idioma versió original: francès
-Producció: Coproducció França-Mònaco; IFC Films / Quad Films / Script Associes / Universal Pictures International / Chaocorp Coproduction / Cinemage 4 / Orange Cinema, 2010
-Durada: 99 minuts
-Fotografia: Thierry Arbogast
-Música: Klaus Badelt</desc>
+Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
+Durada: 105 minuts
+Guió: David Foenkinos, basat en la seva novel·la
+Fotografia: Rémy Chevrin</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261219170512 +0100" stop="20261219184730 +0100" channel="tem1">
-    <title lang="ca">Una mica gelosa</title>
-    <desc lang="ca">UNA MICA GELOSA (Jalouse)
-Direcció i guió: David Foenkinos, Stéphane Foenkinos
-Producció: Mandarin Production
-País: França
-Durada: 102 minuts
-Any: 2017
-Fotografia: Guillaume Deffontaines
-Intèrprets: Karin Viard, Marie-Julie Baup, Thibault de Montalembert, Anaïs Demoustier, Anne Dorval, Corentin Fila, Stéphane Foenkinos, Éric Frey, Bruno Todeschini, Dara Tombroff
-
-Sobtadament la Nathalie, una dona divorciada professora de francès i mare adorable, esdevé una persona gelosa. El procés de gelosia comença amb la seva pròpia filla, una guapa ballarina de 18 anys. El problema va en augment al començar a ser gelosa amb els seus amic, companys de feina i veïns.</desc>
+  <programme start="20261219203141 +0100" stop="20261219230709 +0100" channel="tem1">
+    <title lang="ca">El que el dia deu a la nit</title>
+    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
+Direcció: Alexandre Arcady
+Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
+Producció: Alexandre Films / BE-FILMS / uFilm
+País de producció: França
+Any de producció: 2012
+Idioma versió original: Francès
+Durada: 155 minuts
+Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
+Música: Armand Amar
+Fotografía: Gilles Henry
+Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
