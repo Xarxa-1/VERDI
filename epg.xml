@@ -3,21 +3,6 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261219230709 +0100" stop="20261220003337 +0100" channel="tem1">
-    <title lang="ca">Els papers d'Aspern</title>
-    <desc lang="ca">ELS PAPERS D'ASPERN 'The Aspern Papers'
-Direcció: Julien Landais
-Guió: Jean Pavans, Julien Landais, Hannah Bhuiya
-Producció: Summerstorm Entertainment, Princeps Films, Cohen Media Group, Film House Germany, BondIt, Umedia
-Any: 2018
-Durada: 90
-País: Regne Unit
-Música: Vincent Carlo
-Fotografia: Philippe Guilbert
-Intèrprets: Jonathan Rhys Meyers, Vanessa Redgrave, Joely Richardson, Lois Robbins, Jon Kortajarena, Poppy Delevingne, Morgane Polanski, Barbara Meier, Alice Aufray, Nicolas Hau
-Morton Vint, un ambiciós editor i crític literari, viatja a Venècia a la recerca de les valuoses cartes que el poeta Jeffrey Aspern va escriure a la seva musa, Juliana Bordereau. Tot i que ja han passat diverses dècades d'aquella història d'amor, la Juliana manté el seu íntim i preuat secret sota clau en una opulenta casa, on viu amb la seva neboda. La intenció d'en Morton és introduir-s'hi com a hoste i captivar la Tina... Una captivadora història d'amor, passió, somnis i obsessions.</desc>
-    <category lang="ca">Pel·lícula</category>
-  </programme>
   <programme start="20261220003337 +0100" stop="20261220022547 +0100" channel="tem1">
     <title lang="ca">Nova vida a Nova York</title>
     <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
@@ -29,6 +14,19 @@ Fotografia: Natasha Braier
 Durada: 112 minuts
 Idioma versió original: francès
 Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
+    <category lang="ca">Pel·lícula</category>
+  </programme>
+  <programme start="20261220022547 +0100" stop="20261220041213 +0100" channel="tem1">
+    <title lang="ca">Ferida</title>
+    <desc lang="ca">FERIDA (Damage)
+Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
+ i European Co-Production Fund (França i Gran Bretanya), 1992
+Direcció: Louis Malle / Durada: 108 minuts
+Guió: David Hare, basat en la novel·la de Josephine Hart
+Fotografia: Peter Biziou (color)
+Música: Zbigniew Preisner
+Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
+A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
