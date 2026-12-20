@@ -3,31 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261220074411 +0100" stop="20261220092629 +0100" channel="tem1">
-    <title lang="ca">Una mica gelosa</title>
-    <desc lang="ca">UNA MICA GELOSA (Jalouse)
-Direcció i guió: David Foenkinos, Stéphane Foenkinos
-Producció: Mandarin Production
-País: França
-Durada: 102 minuts
-Any: 2017
-Fotografia: Guillaume Deffontaines
-Intèrprets: Karin Viard, Marie-Julie Baup, Thibault de Montalembert, Anaïs Demoustier, Anne Dorval, Corentin Fila, Stéphane Foenkinos, Éric Frey, Bruno Todeschini, Dara Tombroff
-
-Sobtadament la Nathalie, una dona divorciada professora de francès i mare adorable, esdevé una persona gelosa. El procés de gelosia comença amb la seva pròpia filla, una guapa ballarina de 18 anys. El problema va en augment al començar a ser gelosa amb els seus amic, companys de feina i veïns.</desc>
+  <programme start="20261220132243 +0100" stop="20261220145524 +0100" channel="tem1">
+    <title lang="ca">El nòvio de la meva mare</title>
+    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
+Idioma versió original: anglès
+Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
+Direcció i guió: Amy Heckerling 
+Durada: 96 minuts
+Fotografia: Brian Tufano (color)
+Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
+Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261220092629 +0100" stop="20261220104715 +0100" channel="tem1">
-    <title lang="ca">Tresor</title>
-    <desc lang="ca">TRESOR (Trésor)
-Fa cinc anys que Jean-Pierre i Nathalie són parella. Per celebrar l'aniversari, Jean-Pierre li regala a la seva xicota un cadell de buldog anglès. Nathalie rep el gosset boja d'alegria i entre l'animal i ella s'estableix un relació tan estreta que Jean-Pierre se sent desplaçat.
-Idioma versió original: francès
-Producció: TF1 Films, 2009 (França)
-Durada: 84 minuts
-Direció i guió: Claude Berri
-Fotografia: Agnès Godard
-Música: diversos autors
-Intèrprets: Alain Chabat, Mathilde Seigner, Hélène Vincent, Isabelle Nanty, Fanny Ardant, Stéphane Freiss</desc>
+  <programme start="20261220145524 +0100" stop="20261220164314 +0100" channel="tem1">
+    <title lang="ca">Cartes a Roxane</title>
+    <desc lang="ca">CARTES A ROXANNE 'Edmond'
+Direcció: Alexis Michalik
+Guió: Alexis Michalik
+Producció: Légende Films, Rosemonde Films, Umedia 
+Any: 2018 
+Durada: 112 
+País: França 
+Música: Romain Trouillet 
+Fotografia: Giovanni Fiore Coltellacci 
+Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
+París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
