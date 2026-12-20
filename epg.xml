@@ -3,31 +3,32 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261220132243 +0100" stop="20261220145524 +0100" channel="tem1">
-    <title lang="ca">El nòvio de la meva mare</title>
-    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
+  <programme start="20261220183524 +0100" stop="20261220200405 +0100" channel="tem1">
+    <title lang="ca">Le week-end</title>
+    <desc lang="ca">LE WEEK-END (Le week-end)
+En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
+Direcció: Roger Michell
+Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
+Guió: Hanif Kureishi
+Música: Jeremy Sams
+Fotografia: Nathalie Durand
 Idioma versió original: anglès
-Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
-Direcció i guió: Amy Heckerling 
-Durada: 96 minuts
-Fotografia: Brian Tufano (color)
-Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
-Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
+Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261220145524 +0100" stop="20261220164314 +0100" channel="tem1">
-    <title lang="ca">Cartes a Roxane</title>
-    <desc lang="ca">CARTES A ROXANNE 'Edmond'
-Direcció: Alexis Michalik
-Guió: Alexis Michalik
-Producció: Légende Films, Rosemonde Films, Umedia 
-Any: 2018 
-Durada: 112 
-País: França 
-Música: Romain Trouillet 
-Fotografia: Giovanni Fiore Coltellacci 
-Intèrprets: Thomas Solivérès, Olivier Gourmet, Lucie Boujenah, Mathilde Seigner, Blandine Bellavoir, Guillaume Bouchède, Alexis Michalik, Dominique Pinon, Jean-Michel Martial, Simon Abkarian, Antoine Duléry, Clémentine Célarié, Alice de Lencquesaing 
-París, 1897. Edmond Rostand és un dramaturg prometedor, però tot el que ha escrit fins ara és un fracàs. Gràcies a la seva admiradora, la gran actriu Sarah Bernhardt, coneix el millor actor del moment, Constant Coquelin, que insisteix a interpretar la seva propera obra. I, a més, la vol estrenar al cap d'unes tres setmanes. El gran problema per a l'Edmond és que encara no la té escrita. Només en té títol: 'Cyrano de Bergerac'.</desc>
+  <programme start="20261220200405 +0100" stop="20261220214028 +0100" channel="tem1">
+    <title lang="ca">Wonder Wheel</title>
+    <desc lang="ca">WONDER WHEEL 'Wonder Wheel'
+Direcció: Woody Allen
+Guió: Woody Allen
+Producció: Gravier Productions, Prime Video, Amazon MGM Studios
+Any: 2017
+Durada: 101
+País: Estats Units
+Fotografia: Vittorio Storaro
+Intèrprets: Kate Winslet, Justin Timberlake, Juno Temple, James Belushi, Jack Gore, Max Casella, Michael Zegarski, Tony Sirico, Debi Mazar, Geneva Carr, Steve Schirripa, David Krumholtz, Robert C. Kirk, Tommy Nohilly, John Doumanian, Tom Guiry, Bobby Slayton
+'Wonder Wheel' ens situa a Coney Island a la dècada del 1950. La Ginny i el Humpty són un matrimoni en crisi. A més, tot s'agreuja quan apareix la filla d'ell, que fuig d'un grup de mafiosos que la volen assassinar.
+</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
