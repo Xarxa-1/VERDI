@@ -3,30 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261220003337 +0100" stop="20261220022547 +0100" channel="tem1">
-    <title lang="ca">Nova vida a Nova York</title>
-    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
-Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
-Direcció i guió: Cédric Klapisch
-Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
-Música: Christophe Minck
-Fotografia: Natasha Braier
-Durada: 112 minuts
-Idioma versió original: francès
-Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
+  <programme start="20261220074411 +0100" stop="20261220092629 +0100" channel="tem1">
+    <title lang="ca">Una mica gelosa</title>
+    <desc lang="ca">UNA MICA GELOSA (Jalouse)
+Direcció i guió: David Foenkinos, Stéphane Foenkinos
+Producció: Mandarin Production
+País: França
+Durada: 102 minuts
+Any: 2017
+Fotografia: Guillaume Deffontaines
+Intèrprets: Karin Viard, Marie-Julie Baup, Thibault de Montalembert, Anaïs Demoustier, Anne Dorval, Corentin Fila, Stéphane Foenkinos, Éric Frey, Bruno Todeschini, Dara Tombroff
+
+Sobtadament la Nathalie, una dona divorciada professora de francès i mare adorable, esdevé una persona gelosa. El procés de gelosia comença amb la seva pròpia filla, una guapa ballarina de 18 anys. El problema va en augment al començar a ser gelosa amb els seus amic, companys de feina i veïns.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261220022547 +0100" stop="20261220041213 +0100" channel="tem1">
-    <title lang="ca">Ferida</title>
-    <desc lang="ca">FERIDA (Damage)
-Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
- i European Co-Production Fund (França i Gran Bretanya), 1992
-Direcció: Louis Malle / Durada: 108 minuts
-Guió: David Hare, basat en la novel·la de Josephine Hart
-Fotografia: Peter Biziou (color)
-Música: Zbigniew Preisner
-Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
-A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
+  <programme start="20261220092629 +0100" stop="20261220104715 +0100" channel="tem1">
+    <title lang="ca">Tresor</title>
+    <desc lang="ca">TRESOR (Trésor)
+Fa cinc anys que Jean-Pierre i Nathalie són parella. Per celebrar l'aniversari, Jean-Pierre li regala a la seva xicota un cadell de buldog anglès. Nathalie rep el gosset boja d'alegria i entre l'animal i ella s'estableix un relació tan estreta que Jean-Pierre se sent desplaçat.
+Idioma versió original: francès
+Producció: TF1 Films, 2009 (França)
+Durada: 84 minuts
+Direció i guió: Claude Berri
+Fotografia: Agnès Godard
+Música: diversos autors
+Intèrprets: Alain Chabat, Mathilde Seigner, Hélène Vincent, Isabelle Nanty, Fanny Ardant, Stéphane Freiss</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
