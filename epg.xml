@@ -3,32 +3,32 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261222022547 +0100" stop="20261222041213 +0100" channel="tem1">
-    <title lang="ca">Ferida</title>
-    <desc lang="ca">FERIDA (Damage)
-Producció: Louis Malle per a NEF, Skreba, Le Studio Canal +, Channel Four
- i European Co-Production Fund (França i Gran Bretanya), 1992
-Direcció: Louis Malle / Durada: 108 minuts
-Guió: David Hare, basat en la novel·la de Josephine Hart
-Fotografia: Peter Biziou (color)
-Música: Zbigniew Preisner
-Intèrprets: Jeremy Irons (Stephen Fleming), Juliette Binoche (Anna Barton), Miranda Richardson (Ingrid), Rupert Graves (Martyn Fleming), Leslie Caron (Elizabeth), Ian Bannen (Edward Lloyd)
-A punt de fer cinquanta anys, Stephen Fleming ha estat elegit per assumir un alt càrrec ministerial. Segur en el seu estable matrimoni, no es pot imaginar la tempesta que s'acosta quan coneix Anna en una festa de l'ambaixada. Malgrat que ella manté una relació amb Martyn, el fill de Stephen, l'atracció física que sorgeix entre ells els conduirà inevitablement a la tragèdia.</desc>
+  <programme start="20261222104715 +0100" stop="20261222132243 +0100" channel="tem1">
+    <title lang="ca">El que el dia deu a la nit</title>
+    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
+Direcció: Alexandre Arcady
+Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
+Producció: Alexandre Films / BE-FILMS / uFilm
+País de producció: França
+Any de producció: 2012
+Idioma versió original: Francès
+Durada: 155 minuts
+Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
+Música: Armand Amar
+Fotografía: Gilles Henry
+Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261222041213 +0100" stop="20261222060000 +0100" channel="tem1">
-    <title lang="ca">El dia del teu casament</title>
-    <desc lang="ca">EL DIA DEL TEU CASAMENT (The right kind of wrong)
-Direcció: Jeremiah Chechik
-Guió: Megan Martin (Novel·la: Tim Sandlin)
-Producció: Nomadic Pictures / Serendipity Point Films
-Durada: 92 minuts
-País de producció: Canadà
-Any de producció: 2013
-Fotografía: Luc Montpellier
-Música: Rachel Portman
-Intèrprets: Ryan Kwanten, Sara Canning, Catherine O'Hara, Will Sasso, Ryan McPartlin, Kristen Hager, Raoul Bhaneja
-En Leo, un escriptor fracassat que treballa de rentaplats, s'acaba separant de la seva dona, la Julie, que va recollint tots els greuges que té contra ell en un blog titulat 'Per què no t'aguanto'. El blog té tant d'èxit que tothom s'acaba assabentant dels defectes d'en Leo. Al mateix temps, ell s'enamora a primera vista d'una noia, la Colette, que va vestida de núvia i s'està a punt de casar. Es fa passar per un convidat, la segueix al ranxo on se celebra la cerimònia i quan en té l'ocasió intenta lligar-se-la, però no se'n surt. En Leo està convençut que la Colette s'ha equivocat casant-se amb un advocat 'pijo', perquè veu que ella és molt diferent. I inicia una campanya de conquista de la Colette.</desc>
+  <programme start="20261222132243 +0100" stop="20261222145524 +0100" channel="tem1">
+    <title lang="ca">El nòvio de la meva mare</title>
+    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
+Idioma versió original: anglès
+Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
+Direcció i guió: Amy Heckerling 
+Durada: 96 minuts
+Fotografia: Brian Tufano (color)
+Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
+Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
