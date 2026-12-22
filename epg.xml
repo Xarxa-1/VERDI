@@ -3,32 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261222104715 +0100" stop="20261222132243 +0100" channel="tem1">
-    <title lang="ca">El que el dia deu a la nit</title>
-    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
-Direcció: Alexandre Arcady
-Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
-Producció: Alexandre Films / BE-FILMS / uFilm
-País de producció: França
-Any de producció: 2012
-Idioma versió original: Francès
-Durada: 155 minuts
-Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
-Música: Armand Amar
-Fotografía: Gilles Henry
-Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
+  <programme start="20261222164314 +0100" stop="20261222183524 +0100" channel="tem1">
+    <title lang="ca">Nova vida a Nova York</title>
+    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
+Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
+Direcció i guió: Cédric Klapisch
+Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
+Música: Christophe Minck
+Fotografia: Natasha Braier
+Durada: 112 minuts
+Idioma versió original: francès
+Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261222132243 +0100" stop="20261222145524 +0100" channel="tem1">
-    <title lang="ca">El nòvio de la meva mare</title>
-    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
+  <programme start="20261222183524 +0100" stop="20261222200405 +0100" channel="tem1">
+    <title lang="ca">Le week-end</title>
+    <desc lang="ca">LE WEEK-END (Le week-end)
+En Nick i la Meg són dos professors britànics madurs. Fa 30 anys que estan casats i com els seus fills ja són grans i s'han independitzat, decideixen tornar a París, on van passar el seu viatge de noces.
+Direcció: Roger Michell
+Intèrprets: Jim Broadbent, Lindsay Duncan, Jeff Goldblum, Olly Alexander, Judith Davis, Xavier De Guillebon, Brice Beaugier, Sébastien Siroux, Marie-France Alvarez, Charlotte Léo, Denis Sebbah, Lee Breton Michelsen
+Guió: Hanif Kureishi
+Música: Jeremy Sams
+Fotografia: Nathalie Durand
 Idioma versió original: anglès
-Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
-Direcció i guió: Amy Heckerling 
-Durada: 96 minuts
-Fotografia: Brian Tufano (color)
-Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
-Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
+Producció: Film4 i Free Range Films, 2013 (Gran Bretanya)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
