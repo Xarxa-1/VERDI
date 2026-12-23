@@ -3,30 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261223170504 +0100" stop="20261223182550 +0100" channel="tem1">
-    <title lang="ca">Tresor</title>
-    <desc lang="ca">TRESOR (Trésor)
-Fa cinc anys que Jean-Pierre i Nathalie són parella. Per celebrar l'aniversari, Jean-Pierre li regala a la seva xicota un cadell de buldog anglès. Nathalie rep el gosset boja d'alegria i entre l'animal i ella s'estableix un relació tan estreta que Jean-Pierre se sent desplaçat.
+  <programme start="20261223214611 +0100" stop="20261223231925 +0100" channel="tem1">
+    <title lang="ca">L'amor és a l'aire</title>
+    <desc lang="ca">L'AMOR ÉS A L'AIRE (Amour &amp; turbulences)
+La Julie torna a París des de Nova York per casar-se. A l'avió li toca seure al costat de l'Antoine, el seu ex. Antoine és un home molt atractiu amb qui la Julie va sortir fa tres anys. Durant les set hores de vol, ell mirarà de reconquistar-la, mentre que ella farà tot el possible per no caure de nou a les seves xarxes.
+Direcció: Alexandre Castagnetti
+Intèrprets: Ludivine Sagnier, Nicolas Bedos, Jonathan Cohen, Arnaud Ducret, Brigitte Catillon
+Guió: Vincent Angell, Xavier Nemo, Nirina Ralanto, Julien Simonet, Nicolas Bedos i Brigitte Bémol
+Fotografia: Yannick Ressigeac
+Durada: 
 Idioma versió original: francès
-Producció: TF1 Films, 2009 (França)
-Durada: 84 minuts
-Direció i guió: Claude Berri
-Fotografia: Agnès Godard
-Música: diversos autors
-Intèrprets: Alain Chabat, Mathilde Seigner, Hélène Vincent, Isabelle Nanty, Fanny Ardant, Stéphane Freiss</desc>
+Producció: Révérence, Manchester Films i Thelma Films, 2013 (França)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261223182550 +0100" stop="20261223201800 +0100" channel="tem1">
-    <title lang="ca">Nova vida a Nova York</title>
-    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
-Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
-Direcció i guió: Cédric Klapisch
-Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
-Música: Christophe Minck
-Fotografia: Natasha Braier
-Durada: 112 minuts
-Idioma versió original: francès
-Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
+  <programme start="20261223231925 +0100" stop="20261224005302 +0100" channel="tem1">
+    <title lang="ca">Els amics del nuvi</title>
+    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
+Idoima versió original: anglès
+Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
+Direcció i guió: Edward Burns
+Durada: 93 minuts
+Fotografia: William Rexer (Technicolor)
+Música: Robert Gary i P.T. Walkley
+Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
+Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
