@@ -3,30 +3,35 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261223214611 +0100" stop="20261223231925 +0100" channel="tem1">
-    <title lang="ca">L'amor és a l'aire</title>
-    <desc lang="ca">L'AMOR ÉS A L'AIRE (Amour &amp; turbulences)
-La Julie torna a París des de Nova York per casar-se. A l'avió li toca seure al costat de l'Antoine, el seu ex. Antoine és un home molt atractiu amb qui la Julie va sortir fa tres anys. Durant les set hores de vol, ell mirarà de reconquistar-la, mentre que ella farà tot el possible per no caure de nou a les seves xarxes.
-Direcció: Alexandre Castagnetti
-Intèrprets: Ludivine Sagnier, Nicolas Bedos, Jonathan Cohen, Arnaud Ducret, Brigitte Catillon
-Guió: Vincent Angell, Xavier Nemo, Nirina Ralanto, Julien Simonet, Nicolas Bedos i Brigitte Bémol
-Fotografia: Yannick Ressigeac
-Durada: 
-Idioma versió original: francès
-Producció: Révérence, Manchester Films i Thelma Films, 2013 (França)</desc>
+  <programme start="20261224023520 +0100" stop="20261224041922 +0100" channel="tem1">
+    <title lang="ca">Abans del capvespre</title>
+    <desc lang="ca">ABANS DEL CAPVESPRE (Before Midnight)
+Direcció: Richard Linklater
+Guió: Richard Linklater, Julie Delpy, Ethan Hawke
+Durada: 104 minuts
+Producció: Sony Pictures Classic / Castle Rock Entertainment
+País de producció: Estats Units
+Any de producció: 2013
+Idioma versió original: Anglès
+Gènere: Romanç. Drama romàntic.
+Música: Graham Reynolds
+Fotografia: Christos Voudouris
+Repartiment: Julie Delpy, Ethan Hawke, Seamus Davey-Fitzpatrick, Jennifer Prior, Charlotte Prior, Xenia Kalogeropoulou, Walter Lassally, Ariane Labed, Yannis Papadopoulos, Athina Rachel Tsangari, Panos Koronis
+La tercera part de la trilogia passa aGrècia. Nou anys després de la seva segona trobada romàntica, el destí torna a fer que es trobin les vides de la Celine (Julie Delpy) i del Jesse (Ethan Hawke).</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261223231925 +0100" stop="20261224005302 +0100" channel="tem1">
-    <title lang="ca">Els amics del nuvi</title>
-    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
-Idoima versió original: anglès
-Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
-Direcció i guió: Edward Burns
-Durada: 93 minuts
-Fotografia: William Rexer (Technicolor)
-Música: Robert Gary i P.T. Walkley
-Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
-Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
+  <programme start="20261224041922 +0100" stop="20261224060000 +0100" channel="tem1">
+    <title lang="ca">Els seductors</title>
+    <desc lang="ca">ELS SEDUCTORS (L'arnacoeur)
+L'Àlex i la seva germana es dediquen a separar parelles. Des de Mònaco fins al Marroc, cap lloc és massa lluny i cap feina és massa difícil. Són els millors fent el que fan, amb una taxa d'èxits del cent per cent. Per més immoral que pugui semblar la seva professió, ells tenen el seu propi codi d'honor. Regla número 1: No separar mai una parella estable. Regla número 2: No enamorar-se mai. Però quan un home els contracta per tal que posin fi a la relació de la seva filla amb el seu nòvio, comencen a trencar les regles.
+Direcció: Pascal Chaumeil
+Guió: Laurent Zeitoun, Jeremy Doner, Yohan Gromb
+Intèrprets: Romain Duris, Vanessa Paradis, Julie Ferrier, François Damiens, Helena Noguerra, Andrew Lincoln, Jacques Frantz, Amandine Dewasmes, Jean-Yves Lafesse
+Idioma versió original: francès
+Producció: Coproducció França-Mònaco; IFC Films / Quad Films / Script Associes / Universal Pictures International / Chaocorp Coproduction / Cinemage 4 / Orange Cinema, 2010
+Durada: 99 minuts
+Fotografia: Thierry Arbogast
+Música: Klaus Badelt</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
