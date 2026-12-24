@@ -3,36 +3,33 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261224153339 +0100" stop="20261224171741 +0100" channel="tem1">
-    <title lang="ca">Abans del capvespre</title>
-    <desc lang="ca">ABANS DEL CAPVESPRE (Before Midnight)
-Direcció: Richard Linklater
-Guió: Richard Linklater, Julie Delpy, Ethan Hawke
-Durada: 104 minuts
-Producció: Sony Pictures Classic / Castle Rock Entertainment
-País de producció: Estats Units
-Any de producció: 2013
-Idioma versió original: Anglès
-Gènere: Romanç. Drama romàntic.
-Música: Graham Reynolds
-Fotografia: Christos Voudouris
-Repartiment: Julie Delpy, Ethan Hawke, Seamus Davey-Fitzpatrick, Jennifer Prior, Charlotte Prior, Xenia Kalogeropoulou, Walter Lassally, Ariane Labed, Yannis Papadopoulos, Athina Rachel Tsangari, Panos Koronis
-La tercera part de la trilogia passa aGrècia. Nou anys després de la seva segona trobada romàntica, el destí torna a fer que es trobin les vides de la Celine (Julie Delpy) i del Jesse (Ethan Hawke).</desc>
+  <programme start="20261224203159 +0100" stop="20261224223426 +0100" channel="tem1">
+    <title lang="ca">Grans esperances</title>
+    <desc lang="ca">GRANS ESPERANCES (Great expectations)
+El fill d'un ferrer molt humil vol convertir-se en un cavaller. Gràcies als diners donats per un benefactor anònim, el jove pot anar a Londres a estudiar. D'aquesta manera, troba l'oportunitat d'apropar-se a la noia de qui està enamorat des que era un nen, neboda d'una aristòcrata. Nova adaptació de la novel·la homònima de Charles Dickens.
+Direcció: Mike Newell
+Intèrprets: Jeremy Irvine, Ralph Fiennes, Helena Bonham Carter, Holliday Grainger, Robbie Coltrane, Olly Alexander, Jason Flemyng, David Walliams, Sally Hawkins, Jessie Cave, Toby Irvine, Ewen Bremner, Ralph Ineson, Richard James
+Idioma versió original: anglès
+Producció: BBC Films, 2012 (Gran Bretanya)
+Durada: 123 minuts
+Guió: David Nicholls, basat en la novel·la homònima de Charles Dickens
+Fotografia: John Mathieson
+Música: Richard Hartley</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261224171741 +0100" stop="20261224184409 +0100" channel="tem1">
-    <title lang="ca">Els papers d'Aspern</title>
-    <desc lang="ca">ELS PAPERS D'ASPERN 'The Aspern Papers'
-Direcció: Julien Landais
-Guió: Jean Pavans, Julien Landais, Hannah Bhuiya
-Producció: Summerstorm Entertainment, Princeps Films, Cohen Media Group, Film House Germany, BondIt, Umedia
-Any: 2018
-Durada: 90
-País: Regne Unit
-Música: Vincent Carlo
-Fotografia: Philippe Guilbert
-Intèrprets: Jonathan Rhys Meyers, Vanessa Redgrave, Joely Richardson, Lois Robbins, Jon Kortajarena, Poppy Delevingne, Morgane Polanski, Barbara Meier, Alice Aufray, Nicolas Hau
-Morton Vint, un ambiciós editor i crític literari, viatja a Venècia a la recerca de les valuoses cartes que el poeta Jeffrey Aspern va escriure a la seva musa, Juliana Bordereau. Tot i que ja han passat diverses dècades d'aquella història d'amor, la Juliana manté el seu íntim i preuat secret sota clau en una opulenta casa, on viu amb la seva neboda. La intenció d'en Morton és introduir-s'hi com a hoste i captivar la Tina... Una captivadora història d'amor, passió, somnis i obsessions.</desc>
+  <programme start="20261224223426 +0100" stop="20261225001218 +0100" channel="tem1">
+    <title lang="ca">Deixa't anar!</title>
+    <desc lang="ca">DEIXA'T ANAR! 'Lasciati andare'
+Direcció: Francesco Amato
+Guió: Francesco Amato, Francesco Bruni, Davide Lantieri
+Producció: Cattleya, Rai
+Any: 2017
+Durada: 97
+País: Itàlia
+Música: Andrea Farri
+Fotografia: Vladan Radovic
+Intèrprets: Toni Servillo, Verónica Echegui, Valentina Carnelutti, Luca Marinelli, Pietro Sermonti, Carla Signoris, Carlo De Ruggieri, Giulio Beranek, Vincenzo Nemolato, Antonio Petrocelli, Glen Blackhall, Paolo Graziosi, Odette Adado, Giacomo Poretti
+Un psicoanalista freudià que viu amb la seva exdona es veu obligat a practicar esport a causa del seu estat de salut. D'aquesta manera coneix la Claudia, una entrenadora personal que el farà veure la vida d'una forma diferent.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
