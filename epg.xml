@@ -3,30 +3,33 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261225001218 +0100" stop="20261225023958 +0100" channel="tem1">
-    <title lang="ca">Petites mentides sense importància</title>
-    <desc lang="ca">PETITES MENTIDES SENSE IMPORTÀNCIA (Les petits mouchoirs)
-Direcció i guió: Guillaume Canet
-Intèrprets: François Cluzet, Marion Cotillard, Benoît Magimel, Gilles Lellouche, Jean Dujardin, Pascale Arbillot, Edouard Montoute, Valérie Bonneton, Laurent Lafitte, Anne Marivin, Louise Monot, Joel Dupuch, Hocine Merabet, Maxim Nucci, Mathieu Chedid, Nikita Lespinasse, Jeanne Dupuch, Marc Maire, Neo Broca
-Idioma versió original: francès
-Producció: Les Productions du Trésor, Europa Corp., M6 Films, Caneo Films, Canal+, Cofinovag, La Compagine Cinematographique Europeenne i Panache Productions, 2010 (França)
-Fotografia: Christophe Offenstein
-Música: diversos autors
-Max, el propietari d'un restaurant d'èxit, i la seva dona Véro conviden un grup d'amics a la seva casa de la platja. És una celebració que fan any rere any al començament de les vacances d'estiu. Però aquest cop, tot just quan estan a punt de marxar de Paris, el seu amic Ludo pateix un accident molt greu i els plans es capgiren.
-</desc>
+  <programme start="20261225073752 +0100" stop="20261225090839 +0100" channel="tem1">
+    <title lang="ca">El nostre últim estiu a Escòcia</title>
+    <desc lang="ca">EL NOSTRE ÚLTIM ESTIU A ESCÒCIA (What we did on our holiday)
+Direcció i guió: Andy Hamilton, Guy Jenkin
+Producció: BBC Films / Lipsync Productions / Origin Pictures
+Any de producció: 2014
+País de producció: Itàlia
+Idioma versió original: Italià
+Durada: 90 minuts
+Fotografía: Martin Hawkins
+Música: Alex Heffes
+Intèrprets: Rosamund Pike, David Tennant, Billy Connolly, Celia Imrie, Emilia Jones, Ben Miller, Amelia Bullmore, Bobby Smalldridge, Alexia Barlier, Imogen Toner, Kirstin Murray
+En Doug i l'Abi són dos pares normals amb tres excèntrics fills que miren de fugir de l'estrés fent un viatge familiar a Escòcia. Allà viuran una gran trobada familiar on retrobaran el Gordie, el peculiar pare d'en Doug. No obstant, el que havia de ser un temps per la reconciliació, aviat esdevé un camp de mines de malentesos, retrets familiars i susceptibilitats ferides.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261225023958 +0100" stop="20261225042409 +0100" channel="tem1">
-    <title lang="ca">La delicadesa</title>
-    <desc lang="ca">LA DELICADESA (La délicatesse)
-Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
-Direcció: David Foenkinos i Stéphane Foenkinos
-Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
+  <programme start="20261225090839 +0100" stop="20261225104836 +0100" channel="tem1">
+    <title lang="ca">Els seductors</title>
+    <desc lang="ca">ELS SEDUCTORS (L'arnacoeur)
+L'Àlex i la seva germana es dediquen a separar parelles. Des de Mònaco fins al Marroc, cap lloc és massa lluny i cap feina és massa difícil. Són els millors fent el que fan, amb una taxa d'èxits del cent per cent. Per més immoral que pugui semblar la seva professió, ells tenen el seu propi codi d'honor. Regla número 1: No separar mai una parella estable. Regla número 2: No enamorar-se mai. Però quan un home els contracta per tal que posin fi a la relació de la seva filla amb el seu nòvio, comencen a trencar les regles.
+Direcció: Pascal Chaumeil
+Guió: Laurent Zeitoun, Jeremy Doner, Yohan Gromb
+Intèrprets: Romain Duris, Vanessa Paradis, Julie Ferrier, François Damiens, Helena Noguerra, Andrew Lincoln, Jacques Frantz, Amandine Dewasmes, Jean-Yves Lafesse
 Idioma versió original: francès
-Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
-Durada: 105 minuts
-Guió: David Foenkinos, basat en la seva novel·la
-Fotografia: Rémy Chevrin</desc>
+Producció: Coproducció França-Mònaco; IFC Films / Quad Films / Script Associes / Universal Pictures International / Chaocorp Coproduction / Cinemage 4 / Orange Cinema, 2010
+Durada: 99 minuts
+Fotografia: Thierry Arbogast
+Música: Klaus Badelt</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
