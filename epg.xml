@@ -3,30 +3,34 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261225151613 +0100" stop="20261225170823 +0100" channel="tem1">
-    <title lang="ca">Nova vida a Nova York</title>
-    <desc lang="ca">NOVA VIDA A NOVA YORK (Casse-tête chinoies)
-Tercera entrega de la saga que va començar amb 'L'auberge spagnole' i 'Les poupées russes'. Molt de temps després del seu curs d'Erasmus a Espanya, Xavier ja està casat i té dos fills. Malgrat l'aparent estabilitat, Xavier continua pensant que la vida és molt complicada. Quan traslladen a la seva dona a Nova York per raons de feina, es trobarà sobrepassat per la situació.
-Direcció i guió: Cédric Klapisch
-Intèrprets: Romain Duris, Audrey Tautou, Cécile De France, Kelly Reilly, Sandrine Holt, Flore Bonaventura, Jochen Hägele, Benoît Jacquot, Pablo Mugnier-Jacob, Margaux Mansart, Amin Djakliou, Clara Abbasi, Li Jun Li, Sharrieff Pugh, Peter McRobbie, Jason Kravits, Byron Jennings
-Música: Christophe Minck
-Fotografia: Natasha Braier
-Durada: 112 minuts
-Idioma versió original: francès
-Producció: Opposite Field Pictures i Ce Qui Me Meut Motion Pictures, 2013 (França)</desc>
+  <programme start="20261225204024 +0100" stop="20261225231552 +0100" channel="tem1">
+    <title lang="ca">El que el dia deu a la nit</title>
+    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
+Direcció: Alexandre Arcady
+Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
+Producció: Alexandre Films / BE-FILMS / uFilm
+País de producció: França
+Any de producció: 2012
+Idioma versió original: Francès
+Durada: 155 minuts
+Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
+Música: Armand Amar
+Fotografía: Gilles Henry
+Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261225170823 +0100" stop="20261225185234 +0100" channel="tem1">
-    <title lang="ca">La delicadesa</title>
-    <desc lang="ca">LA DELICADESA (La délicatesse)
-Nathalie perd l'home de la seva vida en un accident. Després d'una etapa de dol, li costarà de creure que l'amor torni a trucar a la seva porta de la mà de Markus, un company de feina que mai no ha tingut èxit amb les dones. La tendresa de Markus farà que Nathalie torni a sentir-se viva.
-Direcció: David Foenkinos i Stéphane Foenkinos
-Intèrprets: Audrey Tautou, François Damiens, Bruno Todeschini, Pio Marmaï
-Idioma versió original: francès
-Producció: 2.4.7. Films, France 2 Cinéma i StudioCanal, 2011 (França)
-Durada: 105 minuts
-Guió: David Foenkinos, basat en la seva novel·la
-Fotografia: Rémy Chevrin</desc>
+  <programme start="20261225231552 +0100" stop="20261226005810 +0100" channel="tem1">
+    <title lang="ca">Una mica gelosa</title>
+    <desc lang="ca">UNA MICA GELOSA (Jalouse)
+Direcció i guió: David Foenkinos, Stéphane Foenkinos
+Producció: Mandarin Production
+País: França
+Durada: 102 minuts
+Any: 2017
+Fotografia: Guillaume Deffontaines
+Intèrprets: Karin Viard, Marie-Julie Baup, Thibault de Montalembert, Anaïs Demoustier, Anne Dorval, Corentin Fila, Stéphane Foenkinos, Éric Frey, Bruno Todeschini, Dara Tombroff
+
+Sobtadament la Nathalie, una dona divorciada professora de francès i mare adorable, esdevé una persona gelosa. El procés de gelosia comença amb la seva pròpia filla, una guapa ballarina de 18 anys. El problema va en augment al començar a ser gelosa amb els seus amic, companys de feina i veïns.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
