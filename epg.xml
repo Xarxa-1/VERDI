@@ -3,30 +3,31 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261226073047 +0100" stop="20261226085133 +0100" channel="tem1">
-    <title lang="ca">Tresor</title>
-    <desc lang="ca">TRESOR (Trésor)
-Fa cinc anys que Jean-Pierre i Nathalie són parella. Per celebrar l'aniversari, Jean-Pierre li regala a la seva xicota un cadell de buldog anglès. Nathalie rep el gosset boja d'alegria i entre l'animal i ella s'estableix un relació tan estreta que Jean-Pierre se sent desplaçat.
-Idioma versió original: francès
-Producció: TF1 Films, 2009 (França)
-Durada: 84 minuts
-Direció i guió: Claude Berri
-Fotografia: Agnès Godard
-Música: diversos autors
-Intèrprets: Alain Chabat, Mathilde Seigner, Hélène Vincent, Isabelle Nanty, Fanny Ardant, Stéphane Freiss</desc>
+  <programme start="20261226134009 +0100" stop="20261226150637 +0100" channel="tem1">
+    <title lang="ca">Els papers d'Aspern</title>
+    <desc lang="ca">ELS PAPERS D'ASPERN 'The Aspern Papers'
+Direcció: Julien Landais
+Guió: Jean Pavans, Julien Landais, Hannah Bhuiya
+Producció: Summerstorm Entertainment, Princeps Films, Cohen Media Group, Film House Germany, BondIt, Umedia
+Any: 2018
+Durada: 90
+País: Regne Unit
+Música: Vincent Carlo
+Fotografia: Philippe Guilbert
+Intèrprets: Jonathan Rhys Meyers, Vanessa Redgrave, Joely Richardson, Lois Robbins, Jon Kortajarena, Poppy Delevingne, Morgane Polanski, Barbara Meier, Alice Aufray, Nicolas Hau
+Morton Vint, un ambiciós editor i crític literari, viatja a Venècia a la recerca de les valuoses cartes que el poeta Jeffrey Aspern va escriure a la seva musa, Juliana Bordereau. Tot i que ja han passat diverses dècades d'aquella història d'amor, la Juliana manté el seu íntim i preuat secret sota clau en una opulenta casa, on viu amb la seva neboda. La intenció d'en Morton és introduir-s'hi com a hoste i captivar la Tina... Una captivadora història d'amor, passió, somnis i obsessions.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261226085133 +0100" stop="20261226101944 +0100" channel="tem1">
-    <title lang="ca">Àtic sense ascensor</title>
-    <desc lang="ca">ÀTIC SENSE ASCENSOR (5 flights up)
-La Ruth i l'Alex, un matrimoni de Nova York, fa més de 40 anys que viuen al mateix bonic àtic a Brooklyn. Planegen traslladar-se a un altre lloc, doncs la falta d'ascensor de l'edifici comença a ser un problema per a ells, però mentrestant no marxen, recorden tots els moments que han viscut allà, tot esperant les ofertes de possibles compradors.
-Direcció: Richard Loncraine
-Intèrprets: Morgan Freeman, Diane Keaton, Cynthia Nixon, Claire van der Boom, Korey Jackson, Carrie Preston, Sterling Jerins, Josh Pais, Miriam Shor
-Guió: Charlie Peters
-Producció: Focus World / Manu Propria Entertainment / Revelations Entertainment / Latitude Productions, 2014 (Estats Units)
-Durada: 88 minuts
-Fotografia: Jonathan Freeman
-Música: David Newman</desc>
+  <programme start="20261226150637 +0100" stop="20261226163918 +0100" channel="tem1">
+    <title lang="ca">El nòvio de la meva mare</title>
+    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
+Idioma versió original: anglès
+Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
+Direcció i guió: Amy Heckerling 
+Durada: 96 minuts
+Fotografia: Brian Tufano (color)
+Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
+Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
