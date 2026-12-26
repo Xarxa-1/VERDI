@@ -3,31 +3,34 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261226134009 +0100" stop="20261226150637 +0100" channel="tem1">
-    <title lang="ca">Els papers d'Aspern</title>
-    <desc lang="ca">ELS PAPERS D'ASPERN 'The Aspern Papers'
-Direcció: Julien Landais
-Guió: Jean Pavans, Julien Landais, Hannah Bhuiya
-Producció: Summerstorm Entertainment, Princeps Films, Cohen Media Group, Film House Germany, BondIt, Umedia
-Any: 2018
-Durada: 90
-País: Regne Unit
-Música: Vincent Carlo
-Fotografia: Philippe Guilbert
-Intèrprets: Jonathan Rhys Meyers, Vanessa Redgrave, Joely Richardson, Lois Robbins, Jon Kortajarena, Poppy Delevingne, Morgane Polanski, Barbara Meier, Alice Aufray, Nicolas Hau
-Morton Vint, un ambiciós editor i crític literari, viatja a Venècia a la recerca de les valuoses cartes que el poeta Jeffrey Aspern va escriure a la seva musa, Juliana Bordereau. Tot i que ja han passat diverses dècades d'aquella història d'amor, la Juliana manté el seu íntim i preuat secret sota clau en una opulenta casa, on viu amb la seva neboda. La intenció d'en Morton és introduir-s'hi com a hoste i captivar la Tina... Una captivadora història d'amor, passió, somnis i obsessions.</desc>
+  <programme start="20261226182708 +0100" stop="20261226195508 +0100" channel="tem1">
+    <title lang="ca">La mirada de l'amor</title>
+    <desc lang="ca">LA MIRADA DE L'AMOR (The face of love)
+Nikki és una dona que va perdre el seu marit, de qui estava profundament enamorada. Un dia troba un desconegut que s'assembla molt físicament al seu difunt marit. La semblança és tan extraordinària que Nikki se sentirà atreta per l'home d'una manera irresistible.
+Direcció: Arie Posin
+Intèrprets: Annette Bening, Ed Harris, Robin Williams, Amy Brenneman, Jess Weixler, Linda Park, Jeffrey Vincent Parise, Deana Molle', Kim Farris, Christian Mendez
+Guió: Arie Posin i Matthew McDuffie
+Música: Marcelo Zarvos
+Fotografia: Antonio Riestra
+Durada: 87 minuts
+Idioma versió original: anglès
+Producció: Mockingbird Pictures i Exclusive Films, 2013 (Estats Units)</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261226150637 +0100" stop="20261226163918 +0100" channel="tem1">
-    <title lang="ca">El nòvio de la meva mare</title>
-    <desc lang="ca">EL NÒVIO DE LA MEVA MARE (I could never be your woman)
-Idioma versió original: anglès
-Producció: I Could Never Ltd., Bauer Martinez Studios i Scott Rudin Productions, 2007 (Estats Units)
-Direcció i guió: Amy Heckerling 
-Durada: 96 minuts
-Fotografia: Brian Tufano (color)
-Intèrprets: Michelle Pfeiffer (Rosie), Paul Rudd (Adam), Saoirse Ronan (Izzie), Stacey Dash (Brianna), Fred Willard (Marty), Jon Lovitz (Nathan)
-Rosie és una mare soltera madura que viu a Los Angeles. La seva vida no funciona tan bé com ella voldria: el programa de televisió que produeix té seriosos problemes i les coses a casa tampoc van millor. Rosie se sent fortament atreta per Adam, un home més jove que ella, mentre que Izzie, la seva filla adolescent, s'ha enamorat per primer cop.</desc>
+  <programme start="20261226195508 +0100" stop="20261226223036 +0100" channel="tem1">
+    <title lang="ca">El que el dia deu a la nit</title>
+    <desc lang="ca">EL QUE EL DIA DEU A LA NIT (Ce que le jour doit à la nuit)
+Direcció: Alexandre Arcady
+Guió: Alexandre Arcady, Daniel Saint-Hamont (Novel·la: Yasmina Khadra)
+Producció: Alexandre Films / BE-FILMS / uFilm
+País de producció: França
+Any de producció: 2012
+Idioma versió original: Francès
+Durada: 155 minuts
+Intèrprets: Nora Arnezeder, Fu'ad Aït Aattou, Anne Parillaud, Vincent Perez, Anne Consigny, Mohamed Fellag, Nicolas Giraud, Olivier Barthelemy, Matthias Van Khache, Pierre Abbou, Tayeb Belmihoub, Salim Kechiouche, Marine Vacth
+Música: Armand Amar
+Fotografía: Gilles Henry
+Younes té 9 anys quan el seu pare queda arriuïnat i el confia al seu oncle, un farmacèutic integrat a la comunitat occidental d'Oran. Ara, el seu nou nom és Jonas, i creix entre colons joves dels que es fa amic inseparable i amb els que descobreix l'alegria d'una existència privilegiada malgrat la Segona Guerra Mundial. La seva complicitat fraternal serà posada a prova per l'arribada de l'Emilie, una jove fascinant que esdevindrà objecte del desig de tots ells.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
