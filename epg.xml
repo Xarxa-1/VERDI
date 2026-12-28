@@ -3,36 +3,32 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20261228115607 +0100" stop="20261228134009 +0100" channel="tem1">
-    <title lang="ca">Abans del capvespre</title>
-    <desc lang="ca">ABANS DEL CAPVESPRE (Before Midnight)
-Direcció: Richard Linklater
-Guió: Richard Linklater, Julie Delpy, Ethan Hawke
-Durada: 104 minuts
-Producció: Sony Pictures Classic / Castle Rock Entertainment
-País de producció: Estats Units
+  <programme start="20261228223036 +0100" stop="20261229000316 +0100" channel="tem1">
+    <title lang="ca">El dia del teu casament</title>
+    <desc lang="ca">EL DIA DEL TEU CASAMENT (The right kind of wrong)
+Direcció: Jeremiah Chechik
+Guió: Megan Martin (Novel·la: Tim Sandlin)
+Producció: Nomadic Pictures / Serendipity Point Films
+Durada: 92 minuts
+País de producció: Canadà
 Any de producció: 2013
-Idioma versió original: Anglès
-Gènere: Romanç. Drama romàntic.
-Música: Graham Reynolds
-Fotografia: Christos Voudouris
-Repartiment: Julie Delpy, Ethan Hawke, Seamus Davey-Fitzpatrick, Jennifer Prior, Charlotte Prior, Xenia Kalogeropoulou, Walter Lassally, Ariane Labed, Yannis Papadopoulos, Athina Rachel Tsangari, Panos Koronis
-La tercera part de la trilogia passa aGrècia. Nou anys després de la seva segona trobada romàntica, el destí torna a fer que es trobin les vides de la Celine (Julie Delpy) i del Jesse (Ethan Hawke).</desc>
+Fotografía: Luc Montpellier
+Música: Rachel Portman
+Intèrprets: Ryan Kwanten, Sara Canning, Catherine O'Hara, Will Sasso, Ryan McPartlin, Kristen Hager, Raoul Bhaneja
+En Leo, un escriptor fracassat que treballa de rentaplats, s'acaba separant de la seva dona, la Julie, que va recollint tots els greuges que té contra ell en un blog titulat 'Per què no t'aguanto'. El blog té tant d'èxit que tothom s'acaba assabentant dels defectes d'en Leo. Al mateix temps, ell s'enamora a primera vista d'una noia, la Colette, que va vestida de núvia i s'està a punt de casar. Es fa passar per un convidat, la segueix al ranxo on se celebra la cerimònia i quan en té l'ocasió intenta lligar-se-la, però no se'n surt. En Leo està convençut que la Colette s'ha equivocat casant-se amb un advocat 'pijo', perquè veu que ella és molt diferent. I inicia una campanya de conquista de la Colette.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20261228134009 +0100" stop="20261228150637 +0100" channel="tem1">
-    <title lang="ca">Els papers d'Aspern</title>
-    <desc lang="ca">ELS PAPERS D'ASPERN 'The Aspern Papers'
-Direcció: Julien Landais
-Guió: Jean Pavans, Julien Landais, Hannah Bhuiya
-Producció: Summerstorm Entertainment, Princeps Films, Cohen Media Group, Film House Germany, BondIt, Umedia
-Any: 2018
-Durada: 90
-País: Regne Unit
-Música: Vincent Carlo
-Fotografia: Philippe Guilbert
-Intèrprets: Jonathan Rhys Meyers, Vanessa Redgrave, Joely Richardson, Lois Robbins, Jon Kortajarena, Poppy Delevingne, Morgane Polanski, Barbara Meier, Alice Aufray, Nicolas Hau
-Morton Vint, un ambiciós editor i crític literari, viatja a Venècia a la recerca de les valuoses cartes que el poeta Jeffrey Aspern va escriure a la seva musa, Juliana Bordereau. Tot i que ja han passat diverses dècades d'aquella història d'amor, la Juliana manté el seu íntim i preuat secret sota clau en una opulenta casa, on viu amb la seva neboda. La intenció d'en Morton és introduir-s'hi com a hoste i captivar la Tina... Una captivadora història d'amor, passió, somnis i obsessions.</desc>
+  <programme start="20261229000316 +0100" stop="20261229013653 +0100" channel="tem1">
+    <title lang="ca">Els amics del nuvi</title>
+    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
+Idoima versió original: anglès
+Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
+Direcció i guió: Edward Burns
+Durada: 93 minuts
+Fotografia: William Rexer (Technicolor)
+Música: Robert Gary i P.T. Walkley
+Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
+Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
