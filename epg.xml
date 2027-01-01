@@ -3,24 +3,30 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20270101041457 +0100" stop="20270101060000 +0100" channel="tem1">
-    <title lang="ca">Deixa't anar!</title>
-    <desc lang="ca">DEIXA'T ANAR! 'Lasciati andare'
-Direcció: Francesco Amato
-Guió: Francesco Amato, Francesco Bruni, Davide Lantieri
-Producció: Cattleya, Rai
-Any: 2017
-Durada: 97
-País: Itàlia
-Música: Andrea Farri
-Fotografia: Vladan Radovic
-Intèrprets: Toni Servillo, Verónica Echegui, Valentina Carnelutti, Luca Marinelli, Pietro Sermonti, Carla Signoris, Carlo De Ruggieri, Giulio Beranek, Vincenzo Nemolato, Antonio Petrocelli, Glen Blackhall, Paolo Graziosi, Odette Adado, Giacomo Poretti
-Un psicoanalista freudià que viu amb la seva exdona es veu obligat a practicar esport a causa del seu estat de salut. D'aquesta manera coneix la Claudia, una entrenadora personal que el farà veure la vida d'una forma diferent.</desc>
+  <programme start="20270101124637 +0100" stop="20270101142014 +0100" channel="tem1">
+    <title lang="ca">Els amics del nuvi</title>
+    <desc lang="ca">ELS AMICS DEL NUVI (The groomsmen)
+Idoima versió original: anglès
+Producció: Marlboro Road Gang Productions i Bauer Martinez Studios, 2006 (Estats Units)
+Direcció i guió: Edward Burns
+Durada: 93 minuts
+Fotografia: William Rexer (Technicolor)
+Música: Robert Gary i P.T. Walkley
+Intèrprets: Edward Burns (Paulie), Heather Burns (Jules), John Leguizamo (TC), Matthew Lillard (Dez Howard), Donald Logue (Jimbo), Brittany Murphy (Sue)
+Paulie és un jove que està a punt de casar-se amb Sue, la seva nòvia embarassada. Paulie i els seus quatre millors amics reflexionen sobre les seves vides i s'enfronten de diferents maneres, cadascú amb els seus problemes personals, al pas de la joventut a la maduresa.</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20270101060000 +0100" stop="20270101073641 +0100" channel="tem1">
-    <title lang="ca">Ídols, mentides i rock and roll</title>
-    <desc lang="ca">Karchy és un noi hongarès que ha emigrat als Estats Units als anys seixanta. La seva obsessió és adaptar-se al model de vida americà i el captiva un concurs radiofònic que porta un discjòckei, Billy Magic. Karchy es presenta al concurs, el guanya i comença una relació amb Billy, que l'enlluerna. Seguint el seu exemple, es converteix en un personatge mentider fins que descobreix que les mentides poden fer mal.</desc>
+  <programme start="20270101142014 +0100" stop="20270101155616 +0100" channel="tem1">
+    <title lang="ca">Èxit a qualsevol preu</title>
+    <desc lang="ca">ÈXIT A QUALSEVOL PREU (Glengarry Glenn Ross) (+13)
+Producció: Rank Film i Zupnik Enterprises, 1992
+Direcció: James Foley / Durada: 99 minuts
+Guió: David Mamet, basat en la seva obra teatral
+Fotografia: Juan Ruíz Anchía (color)
+Música: James Newton Howard
+Intèrprets: Jack Lemmon, Al Pacino, Alec Baldwin, Ed Harris, Kevin Spacey, Alan Arkin
+Quatre agents immobiliaris han de competir per veure qui fa més vendes. Un executiu força agressiu els fa pressió amb l'alternativa de guanyar un Cadillac i deixar sense feina els que fracassin. Els quatre venedors són éssers desarrelats i castigats per la vida que desconeixen la solidaritat i prescindeixen de l'ètica.
+</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
