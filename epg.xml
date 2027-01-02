@@ -3,33 +3,23 @@
   <channel id="tem1">
     <display-name lang="ca">TEM1</display-name>
   </channel>
-  <programme start="20270101202800 +0100" stop="20270101220811 +0100" channel="tem1">
-    <title lang="ca">L'extraordinari viatge de T.S. Spivet</title>
-    <desc lang="ca">L'EXTRAORDINARI VIATGE DE T.S. SPIVET (L'extravagant voyage du jeune et prodigieux T.S. Spivet)
-Direcció: Jean-Pierre Jeunet
-Guió: Jean-Pierre Jeunet, Guillaume Laurant (Novel·la: Reif Larsen)
-Coproducció franco-canadenca.
-Any: 2013
-Durada: 100 minuts
-Fotografía: Thomas Hardmeier
-Música: Denis Sanacore
-Intèrprets: Kyle Catlett, Helena Bonham Carter, Robert Maillet, Judy Davis, Callum Keith Rennie, Julian Richings, Rick Mercer, Jakob Davies, Dominique Pinon, Niamh Wilson, Amber Goldfarb
-En T.S. Spivet, un nen de deu anys, viu en una granja de Montana amb els seus peculiars pares i la seva germana. Spivet té un talent innat pels invents i la cartografia. Un dia rep la notícia que el Museu Smithsonian li ha concedit el prestigiós premi Baird per la invenció de la màquina del moviment perpetu. És convidat a una recepció i, sense dir-ho a ningú, marxa cap a Washington en un tren de mercaderies.
-</desc>
+  <programme start="20270102011650 +0100" stop="20270102024541 +0100" channel="tem1">
+    <title lang="ca">L'home més enfadat de Brooklyn</title>
+    <desc lang="ca">L'HOME MÉS ENFADAT DE BROOKLYN (The angriest man in Brooklyn)
+La doctora Sharon Gill, que està fent una substitució, li comunica a un pacient, en Henry Altmann, que li queden només 90 minuts de vida. Quan la doctora s'adona del seu error tracta desesperadament de localitzar en Henry. Ell, per la seva banda, està recorrent tot Nova York de manera frenètica per tractar d'esmenar els errors que ha comès a la seva vida.
+Direcció: Phil Alden Robinson
+Intèrprets: Robin Williams, Mila Kunis, Peter Dinklage, Melissa Leo, James Earl Jones, Sutton Foster, Richard Kind, Daniel Raymont, Sunah Bilsted, Jerry Adler
+Guió: Daniel Taplitz
+Música: Mateo Messina
+Fotografia: John Bailey
+idioma versió original: anglès
+Producció: AMIB Productions, Cargo Entertainment i Films de Force Majeure, 2014 (Estats Units)
+Durada: 89 minuts</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
-  <programme start="20270101220811 +0100" stop="20270101234410 +0100" channel="tem1">
-    <title lang="ca">El viatger</title>
-    <desc lang="ca">EL VIATGER (Traveller)
- 
-Producció: Banner Entertainment, 1997
-Direcció: Jack Green / Durada: 93 minuts
-Guió: Jim McGlynn
-Fotografia: David Blocker (color)
-Música: Andy Paley 
-Intèrprets: Bill Paxton (Bokky), Mark Wahlberg (Pat), Julianna Margulies (Jean), James Gammon (Doble D), Luke Askew ((Boss Jack), Nikki Deloach (Kate).
- 
-Quan Pat O'Hara torna a la terra de la seva família a enterrar el pare, vol recuperar les arrels rurals del seu clan. No li resulta fàcil adaptar-se a la vida nòmada de la seva gent ni practicar l'art de l'estafa tal com ells saben fer, i encara menys jugar-se la vida quan els estafats els persegueixen a trets.</desc>
+  <programme start="20270102024541 +0100" stop="20270102041338 +0100" channel="tem1">
+    <title lang="ca">Només es viu una vegada</title>
+    <desc lang="ca">La Nathalie i en George s'acaben de casar, i van de vacances a una idíl·lica caseta apartada de la civilització. En Lance, un antic amic de la Nathalie, els va a visitar. Una nit, en George i en Lance van a pescar, i aleshores apareix l'antic amant i psiquiatre de la Nathalie. Es queda adormit, begut, al llit de la Nathalie, i en George i en Lance tornen a casa. La Nathalie s'espanta i comet un error fatal...</desc>
     <category lang="ca">Pel·lícula</category>
   </programme>
 </tv>
